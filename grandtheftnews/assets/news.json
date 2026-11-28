@@ -1,22 +1,30 @@
 {
-  "updated": "2026-11-28T17:27:57.400Z",
+  "updated": "2026-11-28T23:33:10.491Z",
   "count": 24,
   "items": [
     {
       "lead": true,
-      "src": "Polygon",
-      "title": "GTA 6's Long Development Cycle Even Made Rockstar Question If It Would Ever Launch",
-      "summary": "Rockstar's Rob Nelson admitted that some within studio felt like GTA 6's launch day would never come",
-      "url": "https://www.polygon.com/gta-6-rockstar-questioning-launch/",
-      "date": "2026-11-28T16:40:06.000Z"
+      "src": "IGN",
+      "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
+      "summary": "Worth it for Grand Theft Auto 6.",
+      "url": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
+      "date": "2026-11-28T22:10:00.000Z"
     },
     {
       "lead": false,
-      "src": "Polygon",
-      "title": "So, Did GTA 6 Live up to the Hype?",
-      "summary": "Grand Theft Auto 6 was hyped up for 13 years, and Rockstar just might have actually delivered on the impossible expectations.",
-      "url": "https://www.polygon.com/gta-6-launch-week-expectations/",
-      "date": "2026-11-28T16:01:18.000Z"
+      "src": "PC Gamer",
+      "title": "Rockstar knows GTA 6 players might 'reject' the morality system, but believes it 'changes what GTA can be'",
+      "summary": "Rockstar North co-studio head Rob Nelson said it was designed for players who choose to engage with it.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-knows-gta-6-players-might-reject-the-morality-system-but-believes-it-changes-what-gta-can-be/",
+      "date": "2026-11-28T20:46:21.000Z"
+    },
+    {
+      "lead": false,
+      "src": "PC Gamer",
+      "title": "GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll probably be fixed soon",
+      "summary": "Try it while you can.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/new-gta-6-money-glitch-stash-bag-dupe/",
+      "date": "2026-11-28T18:29:10.000Z"
     },
     {
       "lead": false,
@@ -73,22 +81,6 @@
       "summary": "Check out Raylo's Black Friday gaming subscriptions, including PS5 and Xbox GTA 6 bundles, Nintendo Switch 2, gaming TVs, and more for a complete setup with £0 upfront.",
       "url": "https://www.ign.com/articles/raylos-black-friday-gaming-console-deals",
       "date": "2026-11-28T10:31:06.000Z"
-    },
-    {
-      "lead": false,
-      "src": "PC Gamer",
-      "title": "After falling in love with PS5 haptic feedback in GTA 6, I'm eyeing these Black Friday deals on DualSense controllers",
-      "summary": "Adaptive triggers are my new best friends.",
-      "url": "https://www.pcgamer.com/hardware/controllers/after-falling-in-love-with-ps5-haptic-feedback-in-gta-6-im-eyeing-these-black-friday-deals-on-dualsense-controllers/",
-      "date": "2026-11-27T19:40:21.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
-      "summary": "Worth it for Grand Theft Auto 6.",
-      "url": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
-      "date": "2026-11-27T19:30:00.000Z"
     },
     {
       "lead": false,
@@ -193,6 +185,14 @@
       "summary": "Spoilers for Chapter 1-3 of GTA 6 follow. Read more",
       "url": "https://www.eurogamer.net/gta-6-cinematic-camera-hidden-gem",
       "date": "2026-11-27T14:43:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "I got eaten by a gator in GTA 6 because I exploded too many motorbikes to make a clean getaway",
+      "summary": "Ah yes, the Florida experience",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/i-got-eaten-by-a-gator-in-gta-6-because-i-exploded-too-many-motorbikes-to-make-a-clean-getaway/",
+      "date": "2026-11-27T14:00:00.000Z"
     }
   ]
 }
