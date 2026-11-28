@@ -1,9 +1,81 @@
 {
-  "updated": "2026-11-28T07:28:58.372Z",
+  "updated": "2026-11-28T17:27:57.400Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "Polygon",
+      "title": "GTA 6's Long Development Cycle Even Made Rockstar Question If It Would Ever Launch",
+      "summary": "Rockstar's Rob Nelson admitted that some within studio felt like GTA 6's launch day would never come",
+      "url": "https://www.polygon.com/gta-6-rockstar-questioning-launch/",
+      "date": "2026-11-28T16:40:06.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Polygon",
+      "title": "So, Did GTA 6 Live up to the Hype?",
+      "summary": "Grand Theft Auto 6 was hyped up for 13 years, and Rockstar just might have actually delivered on the impossible expectations.",
+      "url": "https://www.polygon.com/gta-6-launch-week-expectations/",
+      "date": "2026-11-28T16:01:18.000Z"
+    },
+    {
+      "lead": false,
+      "src": "PC Gamer",
+      "title": "GTA 6 has successfully done what only one other game has ever managed: a good nightclub",
+      "summary": "I'm obsessed with Leonida's nightlife.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-has-successfully-done-what-only-one-other-game-has-ever-managed-a-good-nightclub/",
+      "date": "2026-11-28T16:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "GTA 6 took so long partly because devs \"took months\" to animate characters with their hands full",
+      "summary": "\"A massive pain\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-took-so-long-partly-because-rockstar-took-months-to-animate-characters-with-their-hands-full-but-darn-it-it-matters/",
+      "date": "2026-11-28T14:50:49.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "I rescued a hogtied old man from BDSM hell in GTA 6 and all I got was $3,000",
+      "summary": "And in that moment, Jason wished he was still unconscious",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/i-rescued-a-hogtied-old-man-from-bdsm-hell-in-gta-6-and-all-i-got-was-usd3-000/",
+      "date": "2026-11-28T14:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "GTA 6’s Criminal Profile Isn’t a Morality Spectrum – It’s an RPG Class System",
+      "summary": "Doing violent crimes changes your criminal profile in GTA 6, but this isn't a punishment for being \"evil\" - it's a new take on the RPG class system.",
+      "url": "https://www.ign.com/articles/gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-class-system",
+      "date": "2026-11-28T13:30:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "An easy-to-miss GTA 6 scene sheds new light on Mandy and Jason",
+      "summary": "Warning: spoilers for GTA 6 follow. Read more",
+      "url": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
+      "date": "2026-11-28T13:05:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "Even GTA 6 devs \"felt like the day would never come\" that it launches, Rockstar's Rob Nelson says",
+      "summary": "The 13-year wait is over",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/even-gta-6-devs-felt-like-the-day-would-never-come-that-it-launches-rockstars-rob-nelson-says-it-feels-surreal/",
+      "date": "2026-11-28T11:25:28.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "Raylo's Black Friday Deals Mean You Can Get A PS5 With GTA 6 & Other Consoles Right Away at Under £20 a Month",
+      "summary": "Check out Raylo's Black Friday gaming subscriptions, including PS5 and Xbox GTA 6 bundles, Nintendo Switch 2, gaming TVs, and more for a complete setup with £0 upfront.",
+      "url": "https://www.ign.com/articles/raylos-black-friday-gaming-console-deals",
+      "date": "2026-11-28T10:31:06.000Z"
+    },
+    {
+      "lead": false,
       "src": "PC Gamer",
       "title": "After falling in love with PS5 haptic feedback in GTA 6, I'm eyeing these Black Friday deals on DualSense controllers",
       "summary": "Adaptive triggers are my new best friends.",
@@ -108,14 +180,6 @@
     },
     {
       "lead": false,
-      "src": "IGN",
-      "title": "On Top of Everything Else, GTA 6 Is a Solid Stealth Sandbox",
-      "summary": "I came to GTA 6 for its wild car chases and explosive shootouts, but its the really solid stealth that has me hooked.",
-      "url": "https://www.ign.com/articles/on-top-of-everything-else-gta-6-is-a-solid-stealth-sandbox",
-      "date": "2026-11-27T15:00:00.000Z"
-    },
-    {
-      "lead": false,
       "src": "GamesRadar",
       "title": "How to unlock Hurricanes in GTA 6",
       "summary": "Freddie Gibbs' apocalypse bunker is what will unlock Hurricanes for the first time in GTA 6",
@@ -129,70 +193,6 @@
       "summary": "Spoilers for Chapter 1-3 of GTA 6 follow. Read more",
       "url": "https://www.eurogamer.net/gta-6-cinematic-camera-hidden-gem",
       "date": "2026-11-27T14:43:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "Losing Six Stars in GTA 6 Is Meant to Be Impossible, but Players Are Trying Everything From Interdimensional Portals to Hidden Bunkers",
-      "summary": "Losing six stars in GTA 6 is meant to be impossible, but players are trying everything from interdimensional portals to hidden bunkers to escape the cops.",
-      "url": "https://www.ign.com/articles/losing-six-stars-in-gta-6",
-      "date": "2026-11-27T14:01:09.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "I got eaten by a gator in GTA 6 because I exploded too many motorbikes to make a clean getaway",
-      "summary": "Ah yes, the Florida experience",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/i-got-eaten-by-a-gator-in-gta-6-because-i-exploded-too-many-motorbikes-to-make-a-clean-getaway/",
-      "date": "2026-11-27T14:00:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "It Turns Out Jason Might Have a History With Mandy in GTA 6 After All",
-      "summary": "Mandy is obsessed with Jason in GTA 6, but there's dialogue that suggests they hooked up at least once.",
-      "url": "https://www.ign.com/articles/it-turns-out-jason-might-have-a-history-with-mandy-in-gta-6-after-all",
-      "date": "2026-11-27T12:53:26.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "Former Gran Turismo World Series Competitor Helped Tune GTA 6 Car Physics",
-      "summary": "A former Gran Turismo World Series competitor helped Rockstar tune GTA 6's car physics.",
-      "url": "https://www.ign.com/articles/former-gran-turismo-world-series-competitor-helped-tune-gta-6-car-physics",
-      "date": "2026-11-27T12:34:14.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "Should you participate or not as the pool boy in GTA 6?",
-      "summary": "Should you participate as the pool boy in GTA 6?",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/all-pool-boy-choices-in-the-gta-6-safe-word-mission/",
-      "date": "2026-11-27T12:27:14.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 multiplayer reportedly running on PC as unofficial ports near completion",
-      "summary": "There are apparently mods now, too",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-multiplayer-reportedly-running-on-pc-as-unofficial-ports-near-completion-but-its-certainly-no-grand-theft-auto-online/",
-      "date": "2026-11-27T11:53:08.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "Rockstar boss \"so grateful\" to have kept GTA 6's big prologue twist a secret - and reveals Tomás' story could have been very different",
-      "summary": "If you've played the first 20 minutes or so of Grand Theft Auto 6 , you'll know there's a hugely significant plot revelation there - one Rockstar somehow managed to keep entirely secret until the game's launch. Read more",
-      "url": "https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret",
-      "date": "2026-11-27T11:31:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "All the GTA 6 stat boost missions we've found",
-      "summary": "All the GTA 6 stat boost missions we've found",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/",
-      "date": "2026-11-27T10:55:53.000Z"
     }
   ]
 }
