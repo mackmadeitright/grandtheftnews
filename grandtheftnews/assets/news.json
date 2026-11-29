@@ -1,22 +1,54 @@
 {
-  "updated": "2026-11-29T17:37:59.917Z",
+  "updated": "2026-11-29T23:55:49.605Z",
   "count": 24,
   "items": [
     {
       "lead": true,
-      "src": "Polygon",
-      "title": "I’ve Never Liked GTA Games. GTA 6 Changed My Mind",
-      "summary": "Rockstar Games' series left me cold until Grand Theft Auto 6 melted my defences and showed me what the games really are",
-      "url": "https://www.polygon.com/patch-notes-gta-6-convert/",
-      "date": "2026-11-29T15:00:17.000Z"
+      "src": "PC Gamer",
+      "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
+      "summary": "Is it realism or is it hard mode?",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-completely-rewrote-gta-6s-vehicle-simulation-and-its-why-flying-planes-is-harder-than-ever-before/",
+      "date": "2026-11-29T23:16:08.000Z"
     },
     {
       "lead": false,
-      "src": "Polygon",
-      "title": "GTA 6 Caused An Underrated Carly Rae Jepsen Song To Blow Up On The Charts",
-      "summary": "Run Away With Me is getting a new wave of fans after being featured in GTA 6",
-      "url": "https://www.polygon.com/gta-6-carly-rae-jepsen-song-popularity/",
-      "date": "2026-11-29T14:53:25.000Z"
+      "src": "IGN",
+      "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
+      "summary": "Worth it for Grand Theft Auto 6.",
+      "url": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
+      "date": "2026-11-29T22:05:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "PC Gamer",
+      "title": "GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurrent player count ever",
+      "summary": "Forget Jason and Lucia, it's Arthur and Charles' time now.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fomo-has-given-red-dead-redemption-2-its-highest-steam-concurrent-player-count-ever/",
+      "date": "2026-11-29T19:46:57.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans Await GTA 6 PC Port",
+      "summary": "Red Dead Redemption 2 has reached a new player peak on Steam as fans await the announcement of a GTA 6 PC port from Rockstar Games.",
+      "url": "https://www.ign.com/articles/red-dead-redemption-2-reaches-new-steam-player-peak-as-rockstar-fans-await-gta-6-pc-port",
+      "date": "2026-11-29T19:39:23.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "Singer Carly Rae Jepsen Says Grand Theft Auto 6 Will Make Her A ‘Late In Life Gamer’",
+      "summary": "After Rockstar’s latest has blown up 2015's 'Run Away With Me,' the singer is reconsidering her setlist and her lack of gaming hours",
+      "url": "https://kotaku.com/singer-carly-rae-jepsen-says-grand-theft-auto-6-will-make-her-a-late-in-life-gamer-2001001693",
+      "date": "2026-11-29T19:00:29.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "GTA 6: The Album Is on Sale for as Low as $4.99 for Black Friday",
+      "summary": "If you like the music in the game, check out these deals on the official GTA 6: The Album.",
+      "url": "https://www.ign.com/articles/gta-6-the-album-on-sale-black-friday-2026",
+      "date": "2026-11-29T17:23:48.000Z"
     },
     {
       "lead": false,
@@ -49,14 +81,6 @@
       "summary": "\"We made three versions for all item interactions\".",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6-took-so-long-to-make-partly-because-of-all-the-different-ways-jason-and-lucia-can-hold-stuff-it-was-a-massive-pain/",
       "date": "2026-11-29T10:49:23.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
-      "summary": "Worth it for Grand Theft Auto 6.",
-      "url": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
-      "date": "2026-11-28T22:10:00.000Z"
     },
     {
       "lead": false,
@@ -169,30 +193,6 @@
       "summary": "The natural world is just that much livelier",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/former-rockstar-artist-says-gta-6-looks-almost-flawless-but-loses-to-red-dead-redemption-2-in-a-few-areas/",
       "date": "2026-11-27T16:46:01.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "Don't expect a GTA set outside the USA anytime soon, as Rockstar has \"not had a lot of conversations over doing it anywhere else\"",
-      "summary": "Would Rockstar really set a future Grand Theft Auto game outside of the United States? The concept's been mooted recently, particularly in reporting on a recent Rockstar interview with The Guardian , where co-studio head Rob Nelson quipped: \"Never say never.\" But speaking to Eurogamer in another interview since then…",
-      "url": "https://www.eurogamer.net/gta-outside-usa-unlikely-rockstar-not-had-conversations-over-anywhere-else",
-      "date": "2026-11-27T16:46:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "All 11 GTA 6 meditation spots and where to find them",
-      "summary": "Finding meditation spots in GTA 6 will give you a permanent Focus boost",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-meditation-spots/",
-      "date": "2026-11-27T16:33:08.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 dev defends Rockstar after vote against union deal, says it's \"best place I've ever worked\"",
-      "summary": "\"I never worked a minute of overtime that wasn't purely my own decision\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-dev-defends-rockstar-after-landslide-vote-against-union-deal-says-its-the-best-place-ive-ever-worked-and-it-was-endlessly-frustrating-to-see-people-imply-otherwise/",
-      "date": "2026-11-27T16:02:13.000Z"
     }
   ]
 }
