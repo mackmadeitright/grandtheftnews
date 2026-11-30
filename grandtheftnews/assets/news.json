@@ -1,9 +1,17 @@
 {
-  "updated": "2026-11-29T23:55:49.605Z",
+  "updated": "2026-11-30T07:53:26.625Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "IGN",
+      "title": "'I'm Gonna Become a Late-in-Life Gamer!' — Carly Rae Jepsen Reacts After GTA 6 Ignites 'Run Away With Me' Revival",
+      "summary": "Cary Rae Jepsen said she is ready to be a \"late-in-life gamer\" after GTA 6 helped her song, 'Run Away With Me,' find a new audience.",
+      "url": "https://www.ign.com/articles/im-gonna-become-a-late-in-life-gamer-carly-rae-jepsen-reacts-after-gta-6-ignites-run-away-with-me-revival",
+      "date": "2026-11-29T23:28:22.000Z"
+    },
+    {
+      "lead": false,
       "src": "PC Gamer",
       "title": "Rockstar 'completely rewrote' GTA 6's vehicle simulation and it's why flying planes is harder than ever before",
       "summary": "Is it realism or is it hard mode?",
@@ -185,14 +193,6 @@
       "summary": "From the coolest couples tattoos to the best of Lucia's hair in GTA 6, these are our fave fits",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-outfits/",
       "date": "2026-11-27T16:51:52.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "Ex-Rockstar dev says GTA 6 looks \"almost flawless\" but loses to Red Dead Redemption 2 in a few areas",
-      "summary": "The natural world is just that much livelier",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/former-rockstar-artist-says-gta-6-looks-almost-flawless-but-loses-to-red-dead-redemption-2-in-a-few-areas/",
-      "date": "2026-11-27T16:46:01.000Z"
     }
   ]
 }
