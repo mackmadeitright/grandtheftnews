@@ -1,38 +1,86 @@
 {
-  "updated": "2026-12-03T19:26:44.003Z",
+  "updated": "2026-12-04T10:34:51.959Z",
   "count": 24,
   "items": [
     {
       "lead": true,
-      "src": "Polygon",
-      "title": "All makeup magazine locations for Lucia in GTA 6",
-      "summary": "You can unlock additional makeup styles for Lucia if you scan the right magazines in GTA 6. Here's where to find them.",
-      "url": "https://www.polygon.com/gta-6-lucia-makeup-magazine-locations-all/",
-      "date": "2026-12-03T18:52:15.000Z"
+      "src": "GamesRadar",
+      "title": "When to sell Audacity coin in GTA 6",
+      "summary": "The perfect moment to sell your DaCity coin in GTA 6 is during the final mission",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-audacity-coin-dacity/",
+      "date": "2026-12-04T10:17:08.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "From Picking Up Lucia to Becoming Irredeemable, Here Are All the Ways People Are Already Speedrunning GTA 6",
+      "summary": "The leaderboards for GTA 6 speedrunning open later this month. In the meantime, runners are practicing in their own creative categories.",
+      "url": "https://www.ign.com/articles/gta-6-speedrunning-irredeemable-pick-up-lucia-1-million-dollars",
+      "date": "2026-12-04T09:06:29.000Z"
     },
     {
       "lead": false,
       "src": "PC Gamer",
-      "title": "I just found my favorite car yet in GTA 6, and it's this Cuban Hermes throwback from GTA: Vice City",
-      "summary": "It's a real blast from the past.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-cuban-hermes-throwback-location-gta-vice-city/",
-      "date": "2026-12-03T18:44:34.000Z"
+      "title": "How to get the Gallivanter Baller ST-D in GTA 6",
+      "summary": "Randy's after a terrific car with a rather unfortunate name.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
+      "date": "2026-12-04T05:24:23.000Z"
+    },
+    {
+      "lead": false,
+      "src": "PC Gamer",
+      "title": "How to get the Ascot Paragon in GTA 6",
+      "summary": "Randy's request sends you to the cultish grounds of Chateau Cellerica.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-ascot-paragon-location/",
+      "date": "2026-12-04T04:09:36.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "The Biggest GTA 6 Merch Drops We've Found So Far in 2026",
+      "summary": "Score a six-star wanted haul with the best Grand Theft Auto 6 merch released so far.",
+      "url": "https://www.ign.com/articles/best-grand-theft-auto-6-merchandise",
+      "date": "2026-12-04T00:17:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "PC Gamer",
+      "title": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+      "summary": "Well, there it is.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+      "date": "2026-12-03T23:18:34.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "Here's Why GTA 6's Casinos Are Locked and Prohibit You From Gambling",
+      "summary": "GTA 6 doesn't allow players to visit any of its massive casinos, but that doesn't mean it will always be that way.",
+      "url": "https://www.ign.com/articles/gta-6-locked-casino-reason-rockstar-games",
+      "date": "2026-12-03T22:44:33.000Z"
     },
     {
       "lead": false,
       "src": "Polygon",
-      "title": "GTA 6’s Single Best Mission Is a Ridiculous Ode to the Greatest Fast and Furious Movie",
-      "summary": "Grand Theft Auto 6 is full of great story missions, but the over-the-top Safe Word is a clear highlight.",
-      "url": "https://www.polygon.com/gta-6-best-mission-safe-word/",
-      "date": "2026-12-03T18:27:55.000Z"
+      "title": "How to rob ATMs in GTA 6",
+      "summary": "Robbing ATMs in GTA 6 requires a special truck mod and an item to disable dye packs, but you can rob ATMs on foot, too",
+      "url": "https://www.polygon.com/gta-6-how-to-rob-atms-grand-theft-auto/",
+      "date": "2026-12-03T22:40:30.000Z"
     },
     {
       "lead": false,
-      "src": "Polygon",
-      "title": "GTA 6's Cut Third Protagonist Is Real, and Fans Are Already Piecing Together the Clues",
-      "summary": "GTA 6 was rumored to have had more than two protagonists in early development, and Rockstar confirmed that to be accurate in a recent interview",
-      "url": "https://www.polygon.com/gta-6-third-protagonist-rockstar-clues/",
-      "date": "2026-12-03T18:06:53.000Z"
+      "src": "Kotaku",
+      "title": "GTA 6 Lead Says The Game’s Love Story Is ‘The Most Subversive Thing We Could Do’",
+      "summary": "Love really is punk rock",
+      "url": "https://kotaku.com/gta-6-lead-says-the-games-love-story-is-the-most-subversive-thing-we-could-do-2001003372",
+      "date": "2026-12-03T21:45:46.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "I Suffered Through GTA 6′s Tenebrae Lux Secret Ending For You: Here’s How To Unlock It",
+      "summary": "'I do pray that this door to nowhere actually leads me somewhere...'",
+      "url": "https://kotaku.com/i-suffered-through-gta-6s-tenebrae-lux-secret-ending-for-you-heres-how-to-unlock-it-2001003323",
+      "date": "2026-12-03T19:30:29.000Z"
     },
     {
       "lead": false,
@@ -49,14 +97,6 @@
       "summary": "Chinatown Wars offered a new challenge for GTA to overcome",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/quote-of-the-day-by-rockstar-co-founder-dan-houser-gta-has-to-be-an-m-rating-it-cant-be-softened-to-make-it-family-friendly/",
       "date": "2026-12-03T18:00:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "Can you save Yago in GTA 6?",
-      "summary": "Our guide explains whether it's possible to save Yago in GTA 6 or not.",
-      "url": "https://www.polygon.com/gta-6-yago-can-you-save-grand-theft-auto/",
-      "date": "2026-12-03T17:37:36.000Z"
     },
     {
       "lead": false,
@@ -108,22 +148,6 @@
     },
     {
       "lead": false,
-      "src": "IGN",
-      "title": "Rockstar Hinted At GTA 6's Big Early Game Twist Without Any Of Us Realizing",
-      "summary": "GTA 6 pre-release screenshots of Lucia included a major clue that fans missed at the time.",
-      "url": "https://www.ign.com/articles/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-of-us-realizing",
-      "date": "2026-12-03T13:13:09.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Kotaku",
-      "title": "GTA 6 Does Right By The Queer Community, Except For When It Doesn’t",
-      "summary": "Rockstar put in the work to make GTA 6 gay, which makes the way it treats its named queer character sting all the more",
-      "url": "https://kotaku.com/gta-6-does-right-by-the-queer-community-except-for-when-it-doesnt-2001002721",
-      "date": "2026-12-03T13:00:05.000Z"
-    },
-    {
-      "lead": false,
       "src": "GamesRadar",
       "title": "Where to steal a GTA 6 Pegassi Toros for Randy",
       "summary": "Alongside the, um, striking Lustrous Toros in GTA 6, there are a few other places you can boost this car",
@@ -156,14 +180,6 @@
     },
     {
       "lead": false,
-      "src": "PC Gamer",
-      "title": "GTA 6 is just as controversial as it's always been, but Rockstar had to find new subjects to mine: 'Showing people in love became the most subversive thing we could do'",
-      "summary": "Rockstar had to learn \"how to find satire in a post-satire world\".",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
-      "date": "2026-12-03T11:57:51.000Z"
-    },
-    {
-      "lead": false,
       "src": "GamesRadar",
       "title": "GTA 6 showing people in love \"became the most subversive thing\" Rockstar could do \"in a polarized world\"",
       "summary": "In a world of hate, Grand Theft Auto is bringing the love",
@@ -177,22 +193,6 @@
       "summary": "A new investigation into the failed vote for union recognition at Rockstar Games has discovered that staff were \"spooked\" from supporting the union by suggestions their Grand Theft Auto 6 -related bonuses would be in jeopardy if they did. Read more",
       "url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
       "date": "2026-12-03T11:47:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "GTA 6 Devs Explain Why They Voted Against Rockstar Union Deal",
-      "summary": "A fresh report has revealed why Rockstar staff voted against a recognition agreement with the IWGB Game Workers Union.",
-      "url": "https://www.ign.com/articles/gta-6-rockstar-unionizing-why-vote-failed",
-      "date": "2026-12-03T11:42:12.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "What is the safe code for La Cascara Motel Lieutenant Room in GTA 6?",
-      "summary": "La Cascara Motel has a safe on the top floor, in the Lieutenant Room",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lieutenant-room-safe-code-la-cascara/",
-      "date": "2026-12-03T11:22:51.000Z"
     }
   ]
 }
