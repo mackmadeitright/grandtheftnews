@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-05T02:50:37.519Z",
+  "updated": "2026-12-05T11:43:28.118Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "Eurogamer",
+      "title": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
+      "summary": "Remember, remember, the fifth of December. I think it goes like that? Don't at me. Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie continues to admire GTA 6 - especially its ridiculous setpieces; and Dom posits that Monster Hunter is - and perhaps always w…",
+      "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
+      "date": "2026-12-05T08:00:00.000Z"
+    },
+    {
+      "lead": false,
       "src": "IGN",
       "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
       "summary": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game.",
@@ -185,14 +193,6 @@
       "summary": "The perfect moment to sell your DaCity coin in GTA 6 is during the final mission",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-audacity-coin-dacity/",
       "date": "2026-12-04T10:17:08.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "From Picking Up Lucia to Becoming Irredeemable, Here Are All the Ways People Are Already Speedrunning GTA 6",
-      "summary": "The leaderboards for GTA 6 speedrunning open later this month. In the meantime, runners are practicing in their own creative categories.",
-      "url": "https://www.ign.com/articles/gta-6-speedrunning-irredeemable-pick-up-lucia-1-million-dollars",
-      "date": "2026-12-04T09:06:29.000Z"
     }
   ]
 }
