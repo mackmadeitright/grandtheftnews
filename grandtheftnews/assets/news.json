@@ -1,22 +1,38 @@
 {
-  "updated": "2026-12-04T20:39:29.215Z",
+  "updated": "2026-12-05T02:50:37.519Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "IGN",
+      "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
+      "summary": "Emmy-award winning actor Stephen Root, now best known as the voice of Brian Heder in GTA 6, says he recorded a jaw-dropping 15,000 lines of ADR for Rockstar’s record-breaking game.",
+      "url": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+      "date": "2026-12-05T00:06:34.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions",
+      "summary": "Pop star Carly Rae Jepsen might be one of the biggest fans of GTA 6, and to prove it, she shared a video of her playing through one of Chapter 1's best missions.",
+      "url": "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions",
+      "date": "2026-12-04T21:15:28.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GameSpot",
+      "title": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
+      "summary": "The first few times I took out my cell phone while driving in Grand Theft Auto 6 gave me minor jump scares. As anyone who's played the game knows, bringing up Jason or Lucia's phone screen snaps you to a first-person mode, which initially comes across as a disorienting and incongruous design choice. But it was one w…",
+      "url": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
+      "date": "2026-12-04T21:08:20.000Z"
+    },
+    {
+      "lead": false,
       "src": "GamesRadar",
       "title": "GTA 6 development archives will be preserved at the National Library of France",
       "summary": "Victor Hugo, Albert Camus, and Rockstar walk into a bar",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-development-archives-will-be-preserved-at-the-national-library-of-france-alongside-historic-artifacts-from-the-most-famous-artists-of-all-time/",
       "date": "2026-12-04T20:07:24.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "GTA 6's Locked Casinos Are Frustrating Fans, but There's a Simple Explanation",
-      "summary": "There are many ways to be irresponsible in GTA 6, but gambling isn't one of them. For now, anyway.",
-      "url": "https://www.polygon.com/gta-6-locked-casino-reason/",
-      "date": "2026-12-04T20:00:18.000Z"
     },
     {
       "lead": false,
@@ -33,14 +49,6 @@
       "summary": "GTA 6 players have managed to break into a map housing the crime fest's playable zombie minigame, and what they've found is an area that seems almost too detailed and too similar to Liberty City for a simple, fleeting side activity. Read more",
       "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
       "date": "2026-12-04T19:12:30.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "Forget the Main Missions, These 6 GTA Minigames Are Better",
-      "summary": "Grand Theft Auto 6 brought a selection of great new minigames, and its not the only GTA that has them. Here our some of our favorites over the years.",
-      "url": "https://www.polygon.com/best-gta-minigames-ranked/",
-      "date": "2026-12-04T19:00:21.000Z"
     },
     {
       "lead": false,
@@ -185,14 +193,6 @@
       "summary": "The leaderboards for GTA 6 speedrunning open later this month. In the meantime, runners are practicing in their own creative categories.",
       "url": "https://www.ign.com/articles/gta-6-speedrunning-irredeemable-pick-up-lucia-1-million-dollars",
       "date": "2026-12-04T09:06:29.000Z"
-    },
-    {
-      "lead": false,
-      "src": "PC Gamer",
-      "title": "How to get the Gallivanter Baller ST-D in GTA 6",
-      "summary": "Randy's after a terrific car with a rather unfortunate name.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
-      "date": "2026-12-04T05:24:23.000Z"
     }
   ]
 }
