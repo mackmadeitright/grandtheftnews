@@ -1,9 +1,57 @@
 {
-  "updated": "2026-12-05T11:43:28.118Z",
+  "updated": "2026-12-05T20:17:20.814Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "GameSpot",
+      "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
+      "summary": "Several years ago, the GameSpot video team ran a series of Red Dead Redemption 2 Dirty Arty videos with one goal in mind: Turning Arthur Morgan into the grossest, vilest, most low-down piece of human garbage the world has ever seen. Fast-forward a few years, and while times may have changed, the urge to create a tru…",
+      "url": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
+      "date": "2026-12-05T19:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "PC Gamer",
+      "title": "How would Dan Houser have tackled GTA 6? American Caper offers one possible answer",
+      "summary": "The lead writer left Rockstar right before the pandemic, but his sensibility lives on in his comics.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/how-would-dan-houser-have-tackled-gta-6-american-caper-offers-one-possible-answer/",
+      "date": "2026-12-05T17:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Polygon",
+      "title": "Rockstar Just Preserved GTA 6's Development In An Unprecedented Way",
+      "summary": "The entrusted Bibliothèque nationale de France with never-before-seen materials from GTA 6's development",
+      "url": "https://www.polygon.com/gta-6-national-library-of-france-archive/",
+      "date": "2026-12-05T15:53:48.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "Another 99 Incredible Details in GTA 6",
+      "summary": "The moment we finalised our first dive into GTA 6’s astonishing attention to detail, GTA 6 immediately provided another avalanche of examples!",
+      "url": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
+      "date": "2026-12-05T15:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian",
+      "summary": "\"It's lots of different scenarios\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
+      "date": "2026-12-05T14:46:05.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "GTA 6 devs were \"nervous\" about a Chapter 1 \"slice-of-life\" mission",
+      "summary": "\"You've got to figure out something entertaining to do\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-devs-were-nervous-about-a-chapter-1-slice-of-life-mission-but-rockstar-boss-says-those-non-violent-moments-are-his-favorite/",
+      "date": "2026-12-05T12:49:18.000Z"
+    },
+    {
+      "lead": false,
       "src": "Eurogamer",
       "title": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
       "summary": "Remember, remember, the fifth of December. I think it goes like that? Don't at me. Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie continues to admire GTA 6 - especially its ridiculous setpieces; and Dom posits that Monster Hunter is - and perhaps always w…",
@@ -145,54 +193,6 @@
       "summary": "GTA 6 head of development Rob Nelson has explained how the decision to bake the need to accumulate money directly into the game's narrative stemmed from a realisation neither GTA 5 or Red Dead Redemption 2 nailed their approach to its players’ in-game fortunes.",
       "url": "https://www.ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did",
       "date": "2026-12-04T13:37:28.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "How to find a nile monitor in GTA 6",
-      "summary": "Here's where you need to look to find Nile monitors for Bret in Grand Theft Auto 6",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-nile-monitor/",
-      "date": "2026-12-04T13:07:06.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "'This Is the New Benchmark for All of Us' — Video Game Developers Explain Why GTA 6 Is So Special",
-      "summary": "How do other game developers feel about GTA 6? Is it the technological leap it seems to be, and what stands out to other industry professionals the most? IGN asked devs from across the industry to share what makes GTA 6 special for them.",
-      "url": "https://www.ign.com/articles/this-is-the-new-benchmark-video-game-developers-blown-away-by-gta-6",
-      "date": "2026-12-04T12:36:15.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 had to draw the line with realism to avoid \"boring\" features, says Rockstar boss",
-      "summary": "Moments of role-play have to feel \"additive,\" otherwise they \"would be an annoying level of realism\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-had-to-draw-the-line-with-realism-to-avoid-boring-features-says-rockstar-boss-were-not-going-to-go-up-to-the-cashier-and-pay/",
-      "date": "2026-12-04T12:25:16.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "Some GTA 6 Players Are Confused About How to Get the Various Chapter 3 Final Mission Endings — Here's How It Actually Works",
-      "summary": "Some GTA 6 players are confused about how to get the various Chapter 3 final mission endings — here's how it actually works.",
-      "url": "https://www.ign.com/articles/some-gta-6-players-are-confused-about-how-to-get-the-various-chapter-3-final-mission-endings-heres-how-it-actually-works",
-      "date": "2026-12-04T12:21:21.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "Where to get a GTA 6 Bravado Banshee for Randy",
-      "summary": "If you're looking to pick up a Bravado Banshee in GTA 6, there's one in particular that I recommend",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bravado-banshee/",
-      "date": "2026-12-04T12:15:12.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "When to sell Audacity coin in GTA 6",
-      "summary": "The perfect moment to sell your DaCity coin in GTA 6 is during the final mission",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-audacity-coin-dacity/",
-      "date": "2026-12-04T10:17:08.000Z"
     }
   ]
 }
