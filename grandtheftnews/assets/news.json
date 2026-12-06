@@ -1,9 +1,65 @@
 {
-  "updated": "2026-12-06T11:40:39.601Z",
+  "updated": "2026-12-06T20:17:47.800Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "PC Gamer",
+      "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
+      "summary": "It's a weird time for enjoying games on the personal computer.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gave-steam-a-weaker-november-than-the-previous-year-for-the-first-time-ever-and-83-percent-of-new-steam-games-failed-to-crack-10-concurrent-players-but-its-still-on-track-for-a-record-breaking-2026/",
+      "date": "2026-12-06T19:39:10.000Z"
+    },
+    {
+      "lead": false,
+      "src": "PC Gamer",
+      "title": "Modder breaks into GTA 6's zombie minigame as Jason & Lucia to discover shockingly detailed city",
+      "summary": "Neat.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
+      "date": "2026-12-06T18:27:58.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Polygon",
+      "title": "GTA 6 Proves More Games Need to Embrace Failure",
+      "summary": "GTA 6 lets you fail several key missions and live with the consequences, if you choose",
+      "url": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/",
+      "date": "2026-12-06T17:00:17.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "Branding Podcasters Lament That GTA VI Doesn’t Feature Real Brands: ‘They’re Not Following Fortnite’",
+      "summary": "Art Of The Brand hosts Camille Moore and Phillip Millar feel Rockstar is missing out on the 'innovation' of selling out like other popular games",
+      "url": "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258",
+      "date": "2026-12-06T16:30:16.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "GTA 6 is still a \"power fantasy,\" but Rockstar also asked \"what if there's something else?\"",
+      "summary": "Lucia and Jason have something else on their mind",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-still-meant-to-be-a-power-fantasy-but-rockstar-also-wanted-to-give-players-an-objective-that-is-larger-than-yourself/",
+      "date": "2026-12-06T13:41:46.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+      "summary": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America. As someone who researches historical video games and their marketing, I'm professionally fascinated with its brand, the way the studio speaks (and until recently, very much doesn't speak) about its games, and how it's been…",
+      "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+      "date": "2026-12-06T12:14:50.000Z"
+    },
+    {
+      "lead": false,
+      "src": "PC Gamer",
+      "title": "Widow's Bay actor Stephen Root says he recorded 15,000 lines of incidental dialogue for Grand Theft Auto 6's Brian: 'It's lots and lots of different scenarios'",
+      "summary": "\"You can actually call yourself on the phone. It’s very weird.\"",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/widows-bay-actor-stephen-root-says-he-recorded-15-000-lines-of-incidental-dialogue-for-grand-theft-auto-6s-brian-its-lots-and-lots-of-different-scenarios/",
+      "date": "2026-12-06T11:39:09.000Z"
+    },
+    {
+      "lead": false,
       "src": "GameSpot",
       "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
       "summary": "Several years ago, the GameSpot video team ran a series of Red Dead Redemption 2 Dirty Arty videos with one goal in mind: Turning Arthur Morgan into the grossest, vilest, most low-down piece of human garbage the world has ever seen. Fast-forward a few years, and while times may have changed, the urge to create a tru…",
@@ -137,62 +193,6 @@
       "summary": "A live performance of GTA 6’s soundtrack is heading to The Game Awards 2026. Whether that means it’s French electronic dance duo Justice, who did the game’s original score, or artists who debuted tracks in the game isn’t clear just yet.",
       "url": "https://www.ign.com/articles/the-game-awards-live-music-gta-6",
       "date": "2026-12-04T16:06:52.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "Where to find a GTA 6 Buckingham Jubilee for Randy",
-      "summary": "You can pick up a bubblegum pink version of the British-inspired Buckingham Jubilee in GTA 6 - here's where",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-buckingham-jubilee/",
-      "date": "2026-12-04T16:03:56.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "Where to get a GTA 6 Benefactor Dubsta for Randy",
-      "summary": "When you're looking for the GTA 6 Benefacta Dubsta to check off Randy's list, here's where to go",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-benefactor-dubsta/",
-      "date": "2026-12-04T15:35:36.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 modder uncovers map that looks like Liberty City hiding in a minigame, building up DLC hopes",
-      "summary": "Rockstar is just flexing at this point",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-modder-uncovers-map-that-looks-just-like-liberty-city-hiding-in-a-minigame-building-up-dlc-hopes-thanks-to-the-absurd-level-of-detail-we-were-never-meant-to-see/",
-      "date": "2026-12-04T15:29:08.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GameSpot",
-      "title": "GTA 6’s Music Will Take Center Stage At The Game Awards",
-      "summary": "The year's biggest game, Grand Theft Auto 6, is officially headed to The Game Awards. A special live musical performance will be held at the show, though it's not yet clear who will be in the lineup. https://twitter.com/thegameawards/status/2128855367950147999 This is part of a longstanding tradition at The Game Awa…",
-      "url": "https://www.gamespot.com/articles/gta-6-music-will-take-center-stage-at-the-game-awards/",
-      "date": "2026-12-04T15:13:10.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "Rockstar wanted GTA 6 \"to be funny,\" but had to work out \"how to find satire in a post-satire world\"",
-      "summary": "\"We're all older now, and especially now, nihilism just felt like a poor fit\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-wanted-gta-6-to-be-funny-but-had-to-work-out-how-to-find-satire-in-a-post-satire-world/",
-      "date": "2026-12-04T14:54:26.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than GTA 5 And Red Dead Redemption 2 Ever Did",
-      "summary": "GTA 6 head of development Rob Nelson has explained how the decision to bake the need to accumulate money directly into the game's narrative stemmed from a realisation neither GTA 5 or Red Dead Redemption 2 nailed their approach to its players’ in-game fortunes.",
-      "url": "https://www.ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did",
-      "date": "2026-12-04T13:37:28.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "How to find a nile monitor in GTA 6",
-      "summary": "Here's where you need to look to find Nile monitors for Bret in Grand Theft Auto 6",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-nile-monitor/",
-      "date": "2026-12-04T13:07:06.000Z"
     }
   ]
 }
