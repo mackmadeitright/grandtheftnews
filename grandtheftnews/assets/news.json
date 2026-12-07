@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-06T20:17:47.800Z",
+  "updated": "2026-12-07T02:24:13.140Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "Polygon",
+      "title": "10 Best Open-World Action Games to Play After GTA 6",
+      "summary": "In case your need for violence and freedom remains unsated, here are 10 more sandboxes to explore after GTA 6.",
+      "url": "https://www.polygon.com/best-open-world-action-games-like-gta-6/",
+      "date": "2026-12-07T02:00:18.000Z"
+    },
+    {
+      "lead": false,
       "src": "PC Gamer",
       "title": "GTA 6 gave Steam a weaker November than the previous year for the first time ever and 83% of new Steam games failed to crack 10 concurrent players, but it's still on track for a record-breaking 2026",
       "summary": "It's a weird time for enjoying games on the personal computer.",
@@ -17,14 +25,6 @@
       "summary": "Neat.",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/modder-breaks-into-gta-6s-zombie-minigame-as-jason-and-lucia-to-discover-shockingly-detailed-city/",
       "date": "2026-12-06T18:27:58.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "GTA 6 Proves More Games Need to Embrace Failure",
-      "summary": "GTA 6 lets you fail several key missions and live with the consequences, if you choose",
-      "url": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/",
-      "date": "2026-12-06T17:00:17.000Z"
     },
     {
       "lead": false,
