@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-09T20:32:49.612Z",
+  "updated": "2026-12-10T09:21:43.878Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "PC Gamer",
+      "title": "How to pull off the perfect Cartel Heist in GTA 6",
+      "summary": "Steal more cash, keep the crew alive, and avoid long escape sequences.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
+      "date": "2026-12-10T00:41:20.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Polygon",
+      "title": "The moment Mandy went viral... - GTA 6",
+      "summary": "What's the magic behind Mandy? Just ask her voice actress, Lexi Shoaibi!",
+      "url": "https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6/",
+      "date": "2026-12-10T00:22:55.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "Travis Scott Spotted Filming Music Video With GTA 6 Lucia Actress Manni L. Perez in Miami",
+      "summary": "Travis Scott is filming a music video in Miami, and Manni L. Perez — the voice of Lucia Caminos from GTA 6 — is starring in it.",
+      "url": "https://www.ign.com/articles/travis-scott-spotted-filming-music-video-with-gta-6-lucia-actress-manni-l-perez-in-miami",
+      "date": "2026-12-09T23:19:38.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "GTA 6 Has Taken Over This Retirement Home",
+      "summary": "The 'G' stands for 'grandma'",
+      "url": "https://kotaku.com/gta-6-has-taken-over-this-french-retirement-home-2001006754",
+      "date": "2026-12-09T22:30:45.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "Grand Theft Auto 6 Is Actually A Game About Dealing With Terrible Landlords",
+      "summary": "In Rockstar's latest open world adventure you never get to own a home and instead live on other people's couches",
+      "url": "https://kotaku.com/grand-theft-auto-6-is-game-about-dealing-with-terrible-landlords-2001006722",
+      "date": "2026-12-09T21:30:47.000Z"
+    },
+    {
+      "lead": false,
       "src": "IGN",
       "title": "GTA 6 Online Reportedly Won't Be Released Until Summer 2027 at the Earliest",
       "summary": "A new report claims GTA 6 Online is still roughly six months away from release, but it could take even longer.",
@@ -41,14 +81,6 @@
       "summary": "The next version of GTA Online is still being developed and isn't ready to launch soon, according to multiple sources",
       "url": "https://kotaku.com/sources-grand-theft-auto-6s-multiplayer-mode-might-not-arrive-until-summer-2027-or-later-2001006683",
       "date": "2026-12-09T19:30:55.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "All Vice Beach standout vehicles in GTA 6",
-      "summary": "This is a guide listing all the standout vehicles in Vice Beach in GTA 6 and where to find them.",
-      "url": "https://www.polygon.com/gta-6-standout-vehicles-vice-beach-locations-list-grand-theft-auto/",
-      "date": "2026-12-09T19:28:25.000Z"
     },
     {
       "lead": false,
@@ -124,14 +156,6 @@
     },
     {
       "lead": false,
-      "src": "IGN",
-      "title": "GTA 6 Chapter 2 Originally Started Very Differently, Rockstar Reveals",
-      "summary": "Rockstar has revealed that GTA 6 Chapter 2 originally started very differently. Here's what might have been.",
-      "url": "https://www.ign.com/articles/gta-6-chapter-2-originally-started-very-differently-rockstar-reveals",
-      "date": "2026-12-09T15:10:23.000Z"
-    },
-    {
-      "lead": false,
       "src": "GameSpot",
       "title": "GTA 6 Has Plenty Of Crap Going On, But You Can’t Actually Take One",
       "summary": "Grand Theft Auto 6 continues Rockstar's efforts to make immersive sandboxes with a realistic edge, but only to a point, as the game's protagonists have bladders--and bowels--of steel. While GTA 6 lets you work out, wash up, and get down at clubs, don't expect to spend a few minutes answering nature's call. There's a…",
@@ -169,30 +193,6 @@
       "summary": "GTA 6 seems likely to win big with nine nominations",
       "url": "https://www.gamesradar.com/games/events-conferences/how-to-watch-the-game-awards-2026-and-what-were-expecting-including-the-witcher-4-and-resident-evil-veronica/",
       "date": "2026-12-09T13:06:50.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Kotaku",
-      "title": "I Went To Hear A Pastor Warn Parents About The Horrors Of GTA 6 And Nobody Showed Up",
-      "summary": "Everything old is new again",
-      "url": "https://kotaku.com/i-went-to-a-parents-should-know-before-you-buy-gta-6-talk-2001006171",
-      "date": "2026-12-09T13:00:22.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 PC hopium surges as 44 Rockstar ValveTestApps appear on Steam ahead of The Game Awards",
-      "summary": "These apparent changes aren't quite as new as you might expect",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-hopium-surges-as-44-rockstar-valvetestapps-appear-on-steam-ahead-of-the-game-awards-but-after-investigating-every-single-one-of-them-i-wouldnt-get-your-hopes-up/",
-      "date": "2026-12-09T12:48:04.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "How to play the GTA 6 SAW challenge",
-      "summary": "You can play a deadly game in GTA 6 seemingly inspired by the likes of Hunger Games and SAW",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-saw-manhunt/",
-      "date": "2026-12-09T12:35:37.000Z"
     }
   ]
 }
