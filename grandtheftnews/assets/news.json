@@ -1,14 +1,118 @@
 {
-  "updated": "2026-12-11T05:43:06.706Z",
+  "updated": "2026-12-11T23:12:45.167Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "Kotaku",
+      "title": "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
+      "summary": "Its still one of highest-reviewed games ever, sold a zillion copies, and doesn't need to be defended",
+      "url": "https://kotaku.com/grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-thats-fine-2001007945",
+      "date": "2026-12-11T21:45:51.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "Final Fantasy 7 Revelation Will Demand 250 GB ‘Or More’ Of Your SSD",
+      "summary": "That's more than Grand Theft Auto 6 , which needs around 215 GB on PS5 and Xbox",
+      "url": "https://kotaku.com/final-fantasy-7-revelation-will-demand-250-gb-or-more-of-your-ssd-2001007916",
+      "date": "2026-12-11T20:30:01.000Z"
+    },
+    {
+      "lead": false,
       "src": "Polygon",
-      "title": "TGA Making Doja Cat Announce a 'GTA 6' Award Was Kinda Cruel",
-      "summary": "Doja Cat had to give Rockstar props for its musical decisions in GTA 6, which is awkward for an unexpected reason",
-      "url": "https://www.polygon.com/doja-cat-the-game-awards-gta-6/",
-      "date": "2026-12-11T05:31:17.000Z"
+      "title": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
+      "summary": "You can steal a DSLR camera in GTA 6 from a tourist, but it's missing one key feature: the ability to take photos.",
+      "url": "https://www.polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto/",
+      "date": "2026-12-11T20:00:18.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "God of War lead calls GTA 6 a \"masterpiece that didn’t have to be\"",
+      "summary": "Well when you put it like that, I understand all the hype",
+      "url": "https://www.gamesradar.com/games/open-world/god-of-war-lead-says-gta-6-is-a-masterpiece-that-didnt-have-to-be-and-you-almost-wonder-how-it-was-achievable/",
+      "date": "2026-12-11T19:34:38.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "GTA 6 Is The Sexiest Game In The Series And It’s Not Even Close",
+      "summary": "Fellas, is it gay to have sex with your big-bootied Latina girlfriend on a daily basis?",
+      "url": "https://kotaku.com/gta-6-is-atually-the-sexiest-game-in-the-series-2001007859",
+      "date": "2026-12-11T18:00:59.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "After rejecting Rockstar, a GTA 6 radio host took the role once he could block bands he didn’t like",
+      "summary": "Slayer's guitarist knows what he enjoys",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/after-turning-down-rockstar-one-gta-6-radio-host-took-the-role-once-he-could-block-bands-he-didnt-like-i-would-never-pick-that-song-i-hate-this-f-king-band/",
+      "date": "2026-12-11T17:34:08.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "Actually, GTA 6 did beat Clair Obscur: Expedition 33's Game Awards record, just not in 1 night",
+      "summary": "Rockstar had two statues going in",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/actually-gta-6-did-beat-clair-obscur-expedition-33s-game-awards-record-it-just-didnt-do-it-all-in-1-night/",
+      "date": "2026-12-11T16:38:31.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
+      "summary": "More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: GTA 6 won Game of the Year, Best Game Direction, Best Narrative, Best Score & Music, Best Audio Design, Best Action/Adventure Game, and was the top pick for the Player's Voice award. Additionally, Manni L. Perez wa…",
+      "url": "https://www.eurogamer.net/the-game-awards-2026-gta-6-award-winners",
+      "date": "2026-12-11T15:09:20.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "The Witcher 4’s Game Director on a GTA 5 to GTA 6-Style Generation Leap: ‘For Sure the Scale, the Fidelity’",
+      "summary": "The Witcher 4's game director discusses the GTA 5 to GTA 6-like generational leap between Wild Hunt and Ciri's upcoming adventure.",
+      "url": "https://www.ign.com/articles/the-witcher-4s-game-director-on-a-gta-5-to-gta-6-style-generation-leap-for-sure-the-scale-the-fidelity",
+      "date": "2026-12-11T14:30:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GameSpot",
+      "title": "GTA 6 Is Now The Biggest Winner In TGA History, But With A Big Asterisk",
+      "summary": "Rockstar's GTA 6 won eight total awards at The Game Awards , including overall Game of the Year. Combined with GTA 6's wins for Most Anticipated Game in 2024 and 2025, GTA 6 is now the most celebrated game in the history of the show, surpassing Clair Obscur: Expedition 33, which won nine awards in 2025. The record f…",
+      "url": "https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk/",
+      "date": "2026-12-11T14:13:12.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "How to sell and register cars with advanced trackers in GTA 6",
+      "summary": "Advanced tracker cars in GTA 6 are a pain to deal with, and the ability to register them isn't available until late in the game",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/",
+      "date": "2026-12-11T11:53:29.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "GTA 6 fans furious as The Game Awards casually spoil one of Rockstar's final missions with 0 warning",
+      "summary": "\"Who greenlit this?\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fans-furious-as-the-game-awards-casually-spoil-one-of-rockstars-final-missions-with-no-warning-i-genuinely-cant-believe-they-did-that/",
+      "date": "2026-12-11T11:38:35.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "Vote now to have your say in Eurogamer readers' top 50 games of 2026",
+      "summary": "Somehow another year has passed, and what a year in gaming it's been! A year mostly defined by GTA 6 , perhaps, whose juggernaut impact was felt well before its eventual arrival this November. But as all-consuming as GTA 6 was, there's been plenty of other good stuff too. Read more",
+      "url": "https://www.eurogamer.net/vote-now-eurogamer-readers-top-50-games-of-2026",
+      "date": "2026-12-11T09:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "PC Gamer",
+      "title": "How to get the Devil's Rope Gauntlet in GTA 6",
+      "summary": "A bulletproof standout based on the Bravado Gauntlet Hellfire.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+      "date": "2026-12-11T06:04:45.000Z"
     },
     {
       "lead": false,
@@ -20,67 +124,11 @@
     },
     {
       "lead": false,
-      "src": "IGN",
-      "title": "‘People Still Want Great Single-Player Experiences’ Says Rockstar’s Rob Nelson as GTA 6 Wins GOTY at The Game Awards 2026",
-      "summary": "Grand Theft Auto 6 has won Game of the Year at The Game Awards 2026.",
-      "url": "https://www.ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026",
-      "date": "2026-12-11T04:34:51.000Z"
-    },
-    {
-      "lead": false,
       "src": "PC Gamer",
       "title": "Grand Theft Auto 6 dominates The Game Awards 2026",
       "summary": "Here's the full list of winners.",
       "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
       "date": "2026-12-11T04:34:23.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "'GTA 6' wins Game of the Year in near sweep at The Game Awards",
-      "summary": "GTA 6 was nominated for eight major categories at TGA 2026, including GOTY and Best Narrative. But did Rockstar's title actually sweep?",
-      "url": "https://www.polygon.com/gta-6-game-awards-2026-wins-categories-goty-best-direction-narrative/",
-      "date": "2026-12-11T04:15:34.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Kotaku",
-      "title": "Here Are All Of The 2026 Game Award Winners (And Losers)",
-      "summary": "Did GTA 6 sweep the show? Did Ocarina of Time 's remake grab the Game of Year award?",
-      "url": "https://kotaku.com/here-are-all-of-the-2026-game-award-winners-and-losers-2001007151",
-      "date": "2026-12-11T04:11:15.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "GTA 6 Wins Best Game Direction at The Game Awards 2026",
-      "summary": "Rockstar North head of development Rob Nelson thanked the entire Grand Theft Auto community.",
-      "url": "https://www.ign.com/articles/gta-6-wins-best-game-direction-at-the-game-awards-2026",
-      "date": "2026-12-11T03:47:43.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Kotaku",
-      "title": "Crossfire‘s Director Is Happy GTA 6 Shows That People Like Building A Relationship With An NPC",
-      "summary": "The upcoming third-person shooter stars two characters who have to work together to survive",
-      "url": "https://kotaku.com/crossfires-director-is-happy-gta-6-shows-that-people-like-building-a-relationship-with-an-npc-2001007126",
-      "date": "2026-12-11T03:42:40.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 Lucia actor uses her Game Awards speech to champion humans, not AI",
-      "summary": "\"Not just systems, not just AI, but people\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lucia-actor-uses-her-game-awards-speech-to-champion-humans-not-ai-what-happens-when-actual-artists-real-people-real-creatives-come-together/",
-      "date": "2026-12-11T01:40:25.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GameSpot",
-      "title": "GTA 6 Star Takes Shot At AI During The Game Awards Acceptance Speech",
-      "summary": "The Game Awards are fully underway in a night that promises plenty of shocks, surprise reveals, and close-up shots of Hideo Kojima. One winner that will be of no surprise to anyone, however, is Manni L. Perez winning Best Performance for her role as Lucia in Grand Theft Auto 6. https://www.youtube.com/watch?v=mOixfy…",
-      "url": "https://www.gamespot.com/articles/gta-6-star-takes-shot-at-ai-during-game-awards-acceptance-speech/",
-      "date": "2026-12-11T01:39:13.000Z"
     },
     {
       "lead": false,
@@ -92,35 +140,11 @@
     },
     {
       "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 took \"whatever bits of DNA were appropriate\" from Grand Theft Auto 4 and 5, Rockstar lead says",
-      "summary": "What better inspiration than Liberty City?",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-criminal-profiles-were-inspired-by-the-tension-in-the-choices-you-had-to-make-in-grand-theft-auto-4-and-5-after-a-rockstar-lead-played-through-them-again/",
-      "date": "2026-12-10T20:00:00.000Z"
-    },
-    {
-      "lead": false,
       "src": "Kotaku",
       "title": "The Game Awards 2026 Live Updates: All Of The Winners, Big Game Reveals, And Surprises",
       "summary": "Is the GTA 6 sweep as inevitable as it feels?",
       "url": "https://kotaku.com/the-game-awards-2026-live-updates-all-of-the-winners-big-game-reveals-and-surprises-2001007148",
       "date": "2026-12-10T19:45:50.000Z"
-    },
-    {
-      "lead": false,
-      "src": "PC Gamer",
-      "title": "Rockstar chose GTA 6's location because 'Florida is a good place to give you a wide range of craziness'",
-      "summary": "Leonida is certainly a wild ride.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-chose-gta-6s-location-because-florida-is-a-good-place-to-give-you-a-wide-range-of-craziness/",
-      "date": "2026-12-10T17:23:13.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "Where to find all Illegal Operations in GTA 6",
-      "summary": "Below, we lay out the location of all Illegal Operations and Robberies in GTA 6, from every major gang",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/",
-      "date": "2026-12-10T16:36:47.000Z"
     },
     {
       "lead": false,
@@ -132,27 +156,11 @@
     },
     {
       "lead": false,
-      "src": "PC Gamer",
-      "title": "How to pull off the perfect Cartel Heist in GTA 6",
-      "summary": "Steal more cash, keep the crew alive, and avoid long escape sequences.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-perfect-cartel-heist/",
-      "date": "2026-12-10T00:41:20.000Z"
-    },
-    {
-      "lead": false,
       "src": "Eurogamer",
       "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
       "summary": "Don't expect GTA 6 Online to come out until next summer at the earliest, according to a new report. Read more",
       "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
       "date": "2026-12-09T20:19:10.000Z"
-    },
-    {
-      "lead": false,
-      "src": "PC Gamer",
-      "title": "How to get the Pegassi Toros in GTA 6",
-      "summary": "Randy wants you to steal it, so here's a couple great spots to find one.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-toros-location/",
-      "date": "2026-12-09T19:39:00.000Z"
     },
     {
       "lead": false,
@@ -185,14 +193,6 @@
       "summary": "Of all the different weather scenarios possible in Grand Theft Auto 6 , snow is not among them. That is, in part, because it doesn't snow in Florida, the real-world American state the game's Leonida is based on. But that doesn't mean GTA 6's engine isn't capable of creating snow, as some modders have found. Read more",
       "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
       "date": "2026-12-07T09:21:20.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
-      "summary": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America. As someone who researches historical video games and their marketing, I'm professionally fascinated with its brand, the way the studio speaks (and until recently, very much doesn't speak) about its games, and how it's been…",
-      "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
-      "date": "2026-12-06T12:14:50.000Z"
     }
   ]
 }
