@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-11T23:12:45.167Z",
+  "updated": "2026-12-12T14:35:32.477Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "GamesRadar",
+      "title": "GTA 6 left Rob Nelson \"frustrated\" during 100-hour playthroughs as he couldn't do or see everything",
+      "summary": "\"Some people have been waiting a long time for this, and it isn't something that's meant to be rushed through.\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/",
+      "date": "2026-12-12T14:04:53.000Z"
+    },
+    {
+      "lead": false,
       "src": "Kotaku",
       "title": "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
       "summary": "Its still one of highest-reviewed games ever, sold a zillion copies, and doesn't need to be defended",
@@ -17,14 +25,6 @@
       "summary": "That's more than Grand Theft Auto 6 , which needs around 215 GB on PS5 and Xbox",
       "url": "https://kotaku.com/final-fantasy-7-revelation-will-demand-250-gb-or-more-of-your-ssd-2001007916",
       "date": "2026-12-11T20:30:01.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How",
-      "summary": "You can steal a DSLR camera in GTA 6 from a tourist, but it's missing one key feature: the ability to take photos.",
-      "url": "https://www.polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto/",
-      "date": "2026-12-11T20:00:18.000Z"
     },
     {
       "lead": false,
@@ -116,14 +116,6 @@
     },
     {
       "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 boss says players still want \"single-player experiences of all shapes and sizes\"",
-      "summary": "Rockstar all but sweeped the evening",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-players-still-want-single-player-experiences-of-all-shapes-and-sizes-as-rockstar-steamrolls-the-game-awards-and-bags-goty/",
-      "date": "2026-12-11T04:56:16.000Z"
-    },
-    {
-      "lead": false,
       "src": "PC Gamer",
       "title": "Grand Theft Auto 6 dominates The Game Awards 2026",
       "summary": "Here's the full list of winners.",
@@ -193,6 +185,14 @@
       "summary": "Of all the different weather scenarios possible in Grand Theft Auto 6 , snow is not among them. That is, in part, because it doesn't snow in Florida, the real-world American state the game's Leonida is based on. But that doesn't mean GTA 6's engine isn't capable of creating snow, as some modders have found. Read more",
       "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
       "date": "2026-12-07T09:21:20.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+      "summary": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America. As someone who researches historical video games and their marketing, I'm professionally fascinated with its brand, the way the studio speaks (and until recently, very much doesn't speak) about its games, and how it's been…",
+      "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+      "date": "2026-12-06T12:14:50.000Z"
     }
   ]
 }
