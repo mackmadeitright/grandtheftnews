@@ -1,14 +1,38 @@
 {
-  "updated": "2026-12-13T05:53:50.236Z",
+  "updated": "2026-12-13T21:16:35.148Z",
   "count": 24,
   "items": [
     {
       "lead": true,
-      "src": "Polygon",
-      "title": "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
-      "summary": "The thrilling boat chases in Rockstar's latest lose just a bit of their shine thanks to some button-mapping shenanigans",
-      "url": "https://www.polygon.com/gta-6-boat-chases/",
-      "date": "2026-12-12T22:00:17.000Z"
+      "src": "PC Gamer",
+      "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
+      "summary": "Doing Leonida Justice.",
+      "url": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
+      "date": "2026-12-13T18:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "GTA 6's earnest love story is \"actually very Grand Theft Auto,\" Rockstar boss says",
+      "summary": "\"Where was there for us to go?\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-earnest-love-story-is-actually-very-grand-theft-auto-rockstar-boss-says-because-its-a-rebellious-act-in-a-world-so-polarized-and-so-angry/",
+      "date": "2026-12-13T15:03:04.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
+      "summary": "One of GTA 6's greatest side quests is manifested because it puts Lucia in the driver's seat.",
+      "url": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
+      "date": "2026-12-13T12:30:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "Red Dead Redemption 2 taught Rockstar to be \"really clear\" in GTA 6",
+      "summary": "\"At that level of fidelity, it was jarring.\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/",
+      "date": "2026-12-13T12:14:40.000Z"
     },
     {
       "lead": false,
@@ -100,14 +124,6 @@
     },
     {
       "lead": false,
-      "src": "GamesRadar",
-      "title": "How to sell and register cars with advanced trackers in GTA 6",
-      "summary": "Advanced tracker cars in GTA 6 are a pain to deal with, and the ability to register them isn't available until late in the game",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-remove-advanced-tracker/",
-      "date": "2026-12-11T11:53:29.000Z"
-    },
-    {
-      "lead": false,
       "src": "Eurogamer",
       "title": "Vote now to have your say in Eurogamer readers' top 50 games of 2026",
       "summary": "Somehow another year has passed, and what a year in gaming it's been! A year mostly defined by GTA 6 , perhaps, whose juggernaut impact was felt well before its eventual arrival this November. But as all-consuming as GTA 6 was, there's been plenty of other good stuff too. Read more",
@@ -177,22 +193,6 @@
       "summary": "Of all the different weather scenarios possible in Grand Theft Auto 6 , snow is not among them. That is, in part, because it doesn't snow in Florida, the real-world American state the game's Leonida is based on. But that doesn't mean GTA 6's engine isn't capable of creating snow, as some modders have found. Read more",
       "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
       "date": "2026-12-07T09:21:20.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
-      "summary": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America. As someone who researches historical video games and their marketing, I'm professionally fascinated with its brand, the way the studio speaks (and until recently, very much doesn't speak) about its games, and how it's been…",
-      "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
-      "date": "2026-12-06T12:14:50.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
-      "summary": "Remember, remember, the fifth of December. I think it goes like that? Don't at me. Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie continues to admire GTA 6 - especially its ridiculous setpieces; and Dom posits that Monster Hunter is - and perhaps always w…",
-      "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
-      "date": "2026-12-05T08:00:00.000Z"
     }
   ]
 }
