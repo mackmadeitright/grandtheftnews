@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-13T21:16:35.148Z",
+  "updated": "2026-12-14T13:44:56.463Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "GamesRadar",
+      "title": "Microsoft responds after GTA 6 achievement leaves suspended Xbox users cursing AI moderation tools",
+      "summary": "\"We've since issued a fix\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/microsoft-weighs-in-after-unavoidable-gta-6-achievement-leaves-suspended-xbox-users-cursing-its-ai-moderation-tools/",
+      "date": "2026-12-14T11:38:38.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "How GTA 6′s ‘Tits Ass Drug Money’ Achievement Led AI To Issue Multiple Xbox Account Suspensions",
+      "summary": "Trolls reporting player profiles took advantage of Microsoft's god-awful AI moderation tools",
+      "url": "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-achievement-ai-xbox-profile-ban-2001008472",
+      "date": "2026-12-14T10:00:52.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity-Riddled GTA 6 Achievement",
+      "summary": "Microsoft has admitted its AI moderation tools incorrectly banned Xbox users for unlocking a profanity-riddled GTA 6 achievement after trolls hunted public profiles to report.",
+      "url": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
+      "date": "2026-12-14T07:25:26.000Z"
+    },
+    {
+      "lead": false,
       "src": "PC Gamer",
       "title": "GTA 6's star-studded album has topped the charts, but its original score is just as deserving of praise",
       "summary": "Doing Leonida Justice.",
@@ -84,30 +108,6 @@
     },
     {
       "lead": false,
-      "src": "Kotaku",
-      "title": "GTA 6 Is The Sexiest Game In The Series And It’s Not Even Close",
-      "summary": "Fellas, is it gay to have sex with your big-bootied Latina girlfriend on a daily basis?",
-      "url": "https://kotaku.com/gta-6-is-atually-the-sexiest-game-in-the-series-2001007859",
-      "date": "2026-12-11T18:00:59.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "After rejecting Rockstar, a GTA 6 radio host took the role once he could block bands he didn’t like",
-      "summary": "Slayer's guitarist knows what he enjoys",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/after-turning-down-rockstar-one-gta-6-radio-host-took-the-role-once-he-could-block-bands-he-didnt-like-i-would-never-pick-that-song-i-hate-this-f-king-band/",
-      "date": "2026-12-11T17:34:08.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "Actually, GTA 6 did beat Clair Obscur: Expedition 33's Game Awards record, just not in 1 night",
-      "summary": "Rockstar had two statues going in",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/actually-gta-6-did-beat-clair-obscur-expedition-33s-game-awards-record-it-just-didnt-do-it-all-in-1-night/",
-      "date": "2026-12-11T16:38:31.000Z"
-    },
-    {
-      "lead": false,
       "src": "Eurogamer",
       "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
       "summary": "More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: GTA 6 won Game of the Year, Best Game Direction, Best Narrative, Best Score & Music, Best Audio Design, Best Action/Adventure Game, and was the top pick for the Player's Voice award. Additionally, Manni L. Perez wa…",
@@ -129,22 +129,6 @@
       "summary": "Somehow another year has passed, and what a year in gaming it's been! A year mostly defined by GTA 6 , perhaps, whose juggernaut impact was felt well before its eventual arrival this November. But as all-consuming as GTA 6 was, there's been plenty of other good stuff too. Read more",
       "url": "https://www.eurogamer.net/vote-now-eurogamer-readers-top-50-games-of-2026",
       "date": "2026-12-11T09:00:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "PC Gamer",
-      "title": "How to get the Devil's Rope Gauntlet in GTA 6",
-      "summary": "A bulletproof standout based on the Bravado Gauntlet Hellfire.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
-      "date": "2026-12-11T06:04:45.000Z"
-    },
-    {
-      "lead": false,
-      "src": "PC Gamer",
-      "title": "Grand Theft Auto 6 dominates The Game Awards 2026",
-      "summary": "Here's the full list of winners.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto-6-dominates-the-game-awards-2026/",
-      "date": "2026-12-11T04:34:23.000Z"
     },
     {
       "lead": false,
@@ -193,6 +177,22 @@
       "summary": "Of all the different weather scenarios possible in Grand Theft Auto 6 , snow is not among them. That is, in part, because it doesn't snow in Florida, the real-world American state the game's Leonida is based on. But that doesn't mean GTA 6's engine isn't capable of creating snow, as some modders have found. Read more",
       "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
       "date": "2026-12-07T09:21:20.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
+      "summary": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America. As someone who researches historical video games and their marketing, I'm professionally fascinated with its brand, the way the studio speaks (and until recently, very much doesn't speak) about its games, and how it's been…",
+      "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
+      "date": "2026-12-06T12:14:50.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
+      "summary": "Remember, remember, the fifth of December. I think it goes like that? Don't at me. Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie continues to admire GTA 6 - especially its ridiculous setpieces; and Dom posits that Monster Hunter is - and perhaps always w…",
+      "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
+      "date": "2026-12-05T08:00:00.000Z"
     }
   ]
 }
