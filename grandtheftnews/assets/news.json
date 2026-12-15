@@ -1,30 +1,118 @@
 {
-  "updated": "2026-12-14T13:44:56.463Z",
+  "updated": "2026-12-15T11:56:42.691Z",
   "count": 24,
   "items": [
     {
       "lead": true,
-      "src": "GamesRadar",
-      "title": "Microsoft responds after GTA 6 achievement leaves suspended Xbox users cursing AI moderation tools",
-      "summary": "\"We've since issued a fix\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/microsoft-weighs-in-after-unavoidable-gta-6-achievement-leaves-suspended-xbox-users-cursing-its-ai-moderation-tools/",
-      "date": "2026-12-14T11:38:38.000Z"
+      "src": "Eurogamer",
+      "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
+      "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling, Grand Theft Auto 6 , are not out of the reach for the tech. Read more",
+      "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+      "date": "2026-12-15T11:28:50.000Z"
     },
     {
       "lead": false,
-      "src": "Kotaku",
-      "title": "How GTA 6′s ‘Tits Ass Drug Money’ Achievement Led AI To Issue Multiple Xbox Account Suspensions",
-      "summary": "Trolls reporting player profiles took advantage of Microsoft's god-awful AI moderation tools",
-      "url": "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-achievement-ai-xbox-profile-ban-2001008472",
-      "date": "2026-12-14T10:00:52.000Z"
+      "src": "Eurogamer",
+      "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+      "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2 . And - after director Naoki Hamaguchi hinted that the game might need roughly 200GB on your SSD - t…",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "date": "2026-12-15T11:07:40.000Z"
     },
     {
       "lead": false,
       "src": "IGN",
-      "title": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity-Riddled GTA 6 Achievement",
-      "summary": "Microsoft has admitted its AI moderation tools incorrectly banned Xbox users for unlocking a profanity-riddled GTA 6 achievement after trolls hunted public profiles to report.",
-      "url": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
-      "date": "2026-12-14T07:25:26.000Z"
+      "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+      "summary": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.",
+      "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "date": "2026-12-15T00:17:02.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "Epic COO Claims Grand Theft Auto 6’s Features Are Not ‘Out Of Reach Of AI’",
+      "summary": "The Fortnite company leadership’s AI psychosis continues",
+      "url": "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621",
+      "date": "2026-12-14T22:00:13.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "Epic Games COO reckons AI could make a GTA 6 as you mostly need people for \"human validation of fun\"",
+      "summary": "GPT 6.3 Astra was a \"turning point,\" exec says",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/epic-games-coo-reckons-ai-could-make-a-gta-6-as-you-mostly-need-people-for-human-validation-of-fun/",
+      "date": "2026-12-14T21:49:12.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "How To Use A Cheat Code To Turn GTA 6 Into A Chaos Simulator",
+      "summary": "Sometimes you just want to blow up a bunch of cars or see how long you can fight off police",
+      "url": "https://kotaku.com/how-to-use-a-cheat-code-to-turn-gta-6-into-a-chaos-simulator-2001008554",
+      "date": "2026-12-14T20:00:53.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "GTA 6 boss says it's \"harder to know where to stop\" with complexity in games thanks to new consoles",
+      "summary": "Rob Nelson says \"you have to figure out where you draw that line\" when it comes to that sophistication",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-its-harder-to-know-where-to-stop-with-complexity-in-games-as-new-consoles-like-ps6-and-xbox-helix-loom/",
+      "date": "2026-12-14T17:34:28.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "At 250GB, Final Fantasy 7 Revelation Is Bigger Than GTA 6, PC Specs Confirmed",
+      "summary": "Final Fantasy 7 Revelation is going to be the first of the remake trilogy to actually come out on PC day-and-date with the console version, and while the system requirements are actually quite reasonable, you're going to need a lot of storage to play it.",
+      "url": "https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
+      "date": "2026-12-14T16:24:32.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "GTA 6 Players Have Already Found a Way To Break the Game's Physics and Go Flying Into the Air",
+      "summary": "Like other GTA games before it, GTA 6 has a bug that launches you right into the sky. Here's how it works.",
+      "url": "https://www.ign.com/articles/gta-6-exploit-flying-physics-broken",
+      "date": "2026-12-14T15:53:10.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GameSpot",
+      "title": "GTA 6 Players Have Found A Pretty Crappy Way To Rob Jewelry Stores",
+      "summary": "Robbing a jewelry store in GTA 6 carries certain risks, but players have discovered a (disgusting) way to burgle a joint and get away scot-free in the process. The secret to no-risk jewelry store heists? A tractor and a cart full of fresh manure. The latest GTA 6 life-hack is simple enough to pull off, as all you ne…",
+      "url": "https://www.gamespot.com/articles/gta-6-players-have-found-a-pretty-crappy-way-to-rob-jewelry-stores/",
+      "date": "2026-12-14T15:50:59.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "GTA 6 deals are back in action, and now they're cheaper than Black Friday",
+      "summary": "GTA 6 deals took us by surprise over Black Friday, now this retailer has beaten its old record.",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-just-took-an-extra-discount-on-ps5-now-cheaper-than-black-friday/",
+      "date": "2026-12-14T15:40:04.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "GTA 6 feels like a blend of my beloved Watch Dogs 2 and Yakuza, juggling seriousness and silliness with ease",
+      "summary": "This crime caper has been far from developed in a vacuum",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-feels-like-a-blend-of-my-beloved-watch-dogs-2-and-yakuza/",
+      "date": "2026-12-14T15:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "GTA 6 and Cyberpunk 2077 inspired The Witcher 4 devs to \"up their game\" for their next RPG",
+      "summary": "A touch of Leonida in Cintra and Kovir, anyone?",
+      "url": "https://www.gamesradar.com/games/the-witcher/gta-6-and-cyberpunk-2077-inspired-the-witcher-4-devs-to-up-their-game-for-their-next-rpg-were-exploring-doing-better-on-every-front/",
+      "date": "2026-12-14T14:46:52.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GameSpot",
+      "title": "Avenged Sevenfold Singer Suggests Slayer’s Kerry King Dumped The Band From GTA 6 Radio Station",
+      "summary": "Kerry King and Tom Araya of the metal band Slayer are the hosts for GTA 6 's in-game radio station The Chamber 106.6 , and King has shared some further details about the process, and how he wanted to cut out bands that Rockstar suggested. Meanwhile, Avenged Sevenfold singer M. Shadows made comments that suggest King…",
+      "url": "https://www.gamespot.com/articles/avenged-sevenfold-singer-suggests-slayers-kerry-king-dumped-the-band-from-gta-6-radio-station/",
+      "date": "2026-12-14T14:24:16.000Z"
     },
     {
       "lead": false,
@@ -36,75 +124,11 @@
     },
     {
       "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6's earnest love story is \"actually very Grand Theft Auto,\" Rockstar boss says",
-      "summary": "\"Where was there for us to go?\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-earnest-love-story-is-actually-very-grand-theft-auto-rockstar-boss-says-because-its-a-rebellious-act-in-a-world-so-polarized-and-so-angry/",
-      "date": "2026-12-13T15:03:04.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
-      "summary": "One of GTA 6's greatest side quests is manifested because it puts Lucia in the driver's seat.",
-      "url": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
-      "date": "2026-12-13T12:30:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "Red Dead Redemption 2 taught Rockstar to be \"really clear\" in GTA 6",
-      "summary": "\"At that level of fidelity, it was jarring.\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/",
-      "date": "2026-12-13T12:14:40.000Z"
-    },
-    {
-      "lead": false,
       "src": "PC Gamer",
       "title": "Grand Theft Auto: Vice City review (2003)",
       "summary": "Viva anarchy - it's the finest, Day-Glo-est hour yet for the Grand Theft Auto series",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
       "date": "2026-12-12T18:00:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
-      "summary": "GTA 6 feels nothing like GTA 5, and that's just one of the reasons why we love it.",
-      "url": "https://www.ign.com/articles/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that",
-      "date": "2026-12-12T14:30:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 left Rob Nelson \"frustrated\" during 100-hour playthroughs as he couldn't do or see everything",
-      "summary": "\"Some people have been waiting a long time for this, and it isn't something that's meant to be rushed through.\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-left-rockstar-boss-rob-nelson-slightly-frustrated-during-playthroughs-because-even-after-100-hours-he-couldnt-do-everything-he-wanted/",
-      "date": "2026-12-12T14:04:53.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Kotaku",
-      "title": "Grand Theft Auto 6 No Longer Has A 99 On Metacritic And That’s Fine",
-      "summary": "Its still one of highest-reviewed games ever, sold a zillion copies, and doesn't need to be defended",
-      "url": "https://kotaku.com/grand-theft-auto-6-no-longer-has-a-99-on-metacritic-and-thats-fine-2001007945",
-      "date": "2026-12-11T21:45:51.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Kotaku",
-      "title": "Final Fantasy 7 Revelation Will Demand 250 GB ‘Or More’ Of Your SSD",
-      "summary": "That's more than Grand Theft Auto 6 , which needs around 215 GB on PS5 and Xbox",
-      "url": "https://kotaku.com/final-fantasy-7-revelation-will-demand-250-gb-or-more-of-your-ssd-2001007916",
-      "date": "2026-12-11T20:30:01.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "God of War lead calls GTA 6 a \"masterpiece that didn’t have to be\"",
-      "summary": "Well when you put it like that, I understand all the hype",
-      "url": "https://www.gamesradar.com/games/open-world/god-of-war-lead-says-gta-6-is-a-masterpiece-that-didnt-have-to-be-and-you-almost-wonder-how-it-was-achievable/",
-      "date": "2026-12-11T19:34:38.000Z"
     },
     {
       "lead": false,
@@ -169,30 +193,6 @@
       "summary": "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the game's biggest missions. Read more",
       "url": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
       "date": "2026-12-08T12:21:30.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "GTA 6 already has snow, modders discover, sparking even more speculation there's a festive holiday event waiting to happen",
-      "summary": "Of all the different weather scenarios possible in Grand Theft Auto 6 , snow is not among them. That is, in part, because it doesn't snow in Florida, the real-world American state the game's Leonida is based on. But that doesn't mean GTA 6's engine isn't capable of creating snow, as some modders have found. Read more",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-snow-weather-tech-modder",
-      "date": "2026-12-07T09:21:20.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
-      "summary": "For the last 10 years, it's been my job to watch what Rockstar has been saying about America. As someone who researches historical video games and their marketing, I'm professionally fascinated with its brand, the way the studio speaks (and until recently, very much doesn't speak) about its games, and how it's been…",
-      "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
-      "date": "2026-12-06T12:14:50.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "What we've been playing - \"it was deliriously ridiculous in a way that reminded me sharply of TV series 24\"",
-      "summary": "Remember, remember, the fifth of December. I think it goes like that? Don't at me. Welcome back to our regular feature where we say a bit about the games we've been playing! This week, Bertie continues to admire GTA 6 - especially its ridiculous setpieces; and Dom posits that Monster Hunter is - and perhaps always w…",
-      "url": "https://www.eurogamer.net/what-weve-been-playing-reminded-me-of-24",
-      "date": "2026-12-05T08:00:00.000Z"
     }
   ]
 }
