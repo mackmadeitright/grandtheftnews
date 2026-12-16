@@ -1,9 +1,137 @@
 {
-  "updated": "2026-12-15T11:56:42.691Z",
+  "updated": "2026-12-16T05:51:12.134Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "IGN",
+      "title": "Manni L. Perez’s Game Awards Win Has Fans Going Down the Rabbit Hole of Her Past Roles",
+      "summary": "Manni L. Perez is best known for playing Lucia Caminos in GTA 6, but did you know that she’s also performed in major shows like Law and Order: SVU and Jessica Jones?",
+      "url": "https://www.ign.com/articles/manni-l-perezs-game-awards-win-has-fans-going-down-the-rabbit-hole-of-her-past-roles",
+      "date": "2026-12-15T21:13:25.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GameSpot",
+      "title": "GTA 6 Gets A $10 Discount On PS5",
+      "summary": "Rockstar's Grand Theft Auto 6 is the biggest game in the world right now, and it's also now on sale for the first time, at least on PlayStation 5. Amazon's Woot is currently selling the PS5 edition for $70, which is $10 off its normal $80 price point. One key thing to know about this deal, however, is that it includ…",
+      "url": "https://www.gamespot.com/articles/gta-6-gets-a-10-discount-on-ps5/",
+      "date": "2026-12-15T20:29:46.000Z"
+    },
+    {
+      "lead": false,
+      "src": "PC Gamer",
+      "title": "Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans are only needed for 'validation of fun' and that'd probably only take a few months",
+      "summary": "Daniel Vogel, chief operating officer at Epic, believes the recent release of OpenAI's GPT-6.3 Astra model represents \"a fundamental shift in artistic expression.\"",
+      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
+      "date": "2026-12-15T20:18:58.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "Avenged Sevenfold Frontman Responds After Slayer's Kerry King Reveals He Vetoed Bands He Didn't Like for GTA 6 Radio Station",
+      "summary": "Slayer’s Kerry King revealed that he vetoed several bands and songs from the radio station he co-hosts in GTA 6 — and a recent post from Avenged Sevenfold’s M. Shadows hints that the group could have been one of those bands.",
+      "url": "https://www.ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station",
+      "date": "2026-12-15T19:42:01.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "There are at least 35 crimes in GTA 6 and 13 of them are brand-new to the series",
+      "summary": "Yes, speeding is now a crime",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/there-are-at-least-35-crimes-in-gta-6-and-13-of-them-are-brand-new-to-the-series/",
+      "date": "2026-12-15T18:23:12.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "GTA 6 studio head: \"There is a lot of gameplay on the table still with Grand Theft Auto\"",
+      "summary": "Rob Nelson looks to the series' future",
+      "url": "https://www.gamesradar.com/games/quote-of-the-day-from-gta-6-studio-head-there-is-a-lot-of-gameplay-on-the-table-still-with-grand-theft-auto/",
+      "date": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "Trying To Get To The Bottom Of One Of GTA 6′s Most Debated Features",
+      "summary": "That dark vignette at the top of the screen in GTA 6 isn't there because Jason and Lucia need to sleep",
+      "url": "https://kotaku.com/trying-to-get-to-the-bottom-of-one-of-gta-6s-most-debated-features-2001009336",
+      "date": "2026-12-15T17:30:28.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "How to complete a perfect run of the GTA 6 Cartel Heist",
+      "summary": "End Chapter 3 with a bang by getting all the money in the GTA 6 Cartel Heist",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cartel-heist-perfect-run/",
+      "date": "2026-12-15T17:14:05.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "GTA 6 achievement seemingly still causing suspensions despite Xbox having \"issued a fix\" already",
+      "summary": "Fans are apparently still getting temporary bans",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-achievement-seemingly-still-causing-suspensions-for-xbox-players-despite-microsoft-having-issued-a-fix-already/",
+      "date": "2026-12-15T16:39:53.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "In Grand Theft Auto 6, Being A Gross Little Freak Is More Effective Than Being Violent",
+      "summary": "Poop and dead animals can help you rob banks better than any firearm",
+      "url": "https://kotaku.com/grand-theft-auto-6-hunting-deer-manure-poop-bank-robbery-heist-2001009360",
+      "date": "2026-12-15T16:32:07.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GameSpot",
+      "title": "GTA 6’s Crudest Achievement Is Getting Xbox Players Banned",
+      "summary": "GTA 6 players on Xbox might want to set their profiles to private, as completing Chapter 2 could earn you a two-day ban. Apparently thanks to AI moderation tools not working as intended, players who unlocked the \"Tits Ass Drug Money\" achievement found that little triumph was shared online publicly by default, which…",
+      "url": "https://www.gamespot.com/articles/gta-6s-crudest-achievement-is-getting-xbox-players-in-trouble/",
+      "date": "2026-12-15T15:50:54.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
+      "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar . They were marched from the office - 31 from Rockstar North in Scotland - without much explanation, and it's their retaliatory legal action against Rockstar that has made headlines ever since. Read more",
+      "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+      "date": "2026-12-15T15:43:10.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "What are meteorites in GTA 6 and where did they come from?",
+      "summary": "You can sell GTA 6 meteorites, but dig deeper and you'll uncover a mystery surrounding their origin and powers",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-meteorites/",
+      "date": "2026-12-15T15:39:14.000Z"
+    },
+    {
+      "lead": false,
+      "src": "PC Gamer",
+      "title": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
+      "summary": "Sevenfold was paid by Rockstar for music and likeness, but \"it hasn't shown up yet\".",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band/",
+      "date": "2026-12-15T15:00:46.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "Crushing police cars under my tires in GTA 6, I finally understand the appeal of the big American truck (and wish I didn't)",
+      "summary": "Too many gridlock getaways have led to me living the big truck lifestyle",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/crushing-police-cars-under-my-tires-in-gta-6-i-finally-understand-the-appeal-of-the-big-american-truck-and-wish-i-didnt/",
+      "date": "2026-12-15T15:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GameSpot",
+      "title": "CD Projekt Red Wants The Witcher 4 To Be Bigger In All The Right Ways",
+      "summary": "The bar for open-world games rose with the release of Grand Theft Auto 6 this year, but if any studio is ready to meet that challenge head-on, it's The Witcher 4 developer CD Projekt Red. In November, CDPR joint CEO Michał Nowakowski spoke about how GTA 6 had been a source of inspiration , hoping fans will feel The…",
+      "url": "https://www.gamespot.com/articles/cd-projekt-red-wants-the-witcher-4-to-be-bigger-in-all-the-right-ways/",
+      "date": "2026-12-15T13:05:29.000Z"
+    },
+    {
+      "lead": false,
       "src": "Eurogamer",
       "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
       "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling, Grand Theft Auto 6 , are not out of the reach for the tech. Read more",
@@ -20,22 +148,6 @@
     },
     {
       "lead": false,
-      "src": "IGN",
-      "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
-      "summary": "Epic Games COO Daniel Vogel believes AI could make something comparable to GTA 6 in a matter of months.",
-      "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
-      "date": "2026-12-15T00:17:02.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Kotaku",
-      "title": "Epic COO Claims Grand Theft Auto 6’s Features Are Not ‘Out Of Reach Of AI’",
-      "summary": "The Fortnite company leadership’s AI psychosis continues",
-      "url": "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621",
-      "date": "2026-12-14T22:00:13.000Z"
-    },
-    {
-      "lead": false,
       "src": "GamesRadar",
       "title": "Epic Games COO reckons AI could make a GTA 6 as you mostly need people for \"human validation of fun\"",
       "summary": "GPT 6.3 Astra was a \"turning point,\" exec says",
@@ -44,67 +156,11 @@
     },
     {
       "lead": false,
-      "src": "Kotaku",
-      "title": "How To Use A Cheat Code To Turn GTA 6 Into A Chaos Simulator",
-      "summary": "Sometimes you just want to blow up a bunch of cars or see how long you can fight off police",
-      "url": "https://kotaku.com/how-to-use-a-cheat-code-to-turn-gta-6-into-a-chaos-simulator-2001008554",
-      "date": "2026-12-14T20:00:53.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 boss says it's \"harder to know where to stop\" with complexity in games thanks to new consoles",
-      "summary": "Rob Nelson says \"you have to figure out where you draw that line\" when it comes to that sophistication",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-boss-says-its-harder-to-know-where-to-stop-with-complexity-in-games-as-new-consoles-like-ps6-and-xbox-helix-loom/",
-      "date": "2026-12-14T17:34:28.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "At 250GB, Final Fantasy 7 Revelation Is Bigger Than GTA 6, PC Specs Confirmed",
-      "summary": "Final Fantasy 7 Revelation is going to be the first of the remake trilogy to actually come out on PC day-and-date with the console version, and while the system requirements are actually quite reasonable, you're going to need a lot of storage to play it.",
-      "url": "https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
-      "date": "2026-12-14T16:24:32.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "GTA 6 Players Have Already Found a Way To Break the Game's Physics and Go Flying Into the Air",
-      "summary": "Like other GTA games before it, GTA 6 has a bug that launches you right into the sky. Here's how it works.",
-      "url": "https://www.ign.com/articles/gta-6-exploit-flying-physics-broken",
-      "date": "2026-12-14T15:53:10.000Z"
-    },
-    {
-      "lead": false,
       "src": "GameSpot",
       "title": "GTA 6 Players Have Found A Pretty Crappy Way To Rob Jewelry Stores",
       "summary": "Robbing a jewelry store in GTA 6 carries certain risks, but players have discovered a (disgusting) way to burgle a joint and get away scot-free in the process. The secret to no-risk jewelry store heists? A tractor and a cart full of fresh manure. The latest GTA 6 life-hack is simple enough to pull off, as all you ne…",
       "url": "https://www.gamespot.com/articles/gta-6-players-have-found-a-pretty-crappy-way-to-rob-jewelry-stores/",
       "date": "2026-12-14T15:50:59.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 deals are back in action, and now they're cheaper than Black Friday",
-      "summary": "GTA 6 deals took us by surprise over Black Friday, now this retailer has beaten its old record.",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-just-took-an-extra-discount-on-ps5-now-cheaper-than-black-friday/",
-      "date": "2026-12-14T15:40:04.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 feels like a blend of my beloved Watch Dogs 2 and Yakuza, juggling seriousness and silliness with ease",
-      "summary": "This crime caper has been far from developed in a vacuum",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-feels-like-a-blend-of-my-beloved-watch-dogs-2-and-yakuza/",
-      "date": "2026-12-14T15:00:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 and Cyberpunk 2077 inspired The Witcher 4 devs to \"up their game\" for their next RPG",
-      "summary": "A touch of Leonida in Cintra and Kovir, anyone?",
-      "url": "https://www.gamesradar.com/games/the-witcher/gta-6-and-cyberpunk-2077-inspired-the-witcher-4-devs-to-up-their-game-for-their-next-rpg-were-exploring-doing-better-on-every-front/",
-      "date": "2026-12-14T14:46:52.000Z"
     },
     {
       "lead": false,
@@ -124,14 +180,6 @@
     },
     {
       "lead": false,
-      "src": "PC Gamer",
-      "title": "Grand Theft Auto: Vice City review (2003)",
-      "summary": "Viva anarchy - it's the finest, Day-Glo-est hour yet for the Grand Theft Auto series",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
-      "date": "2026-12-12T18:00:00.000Z"
-    },
-    {
-      "lead": false,
       "src": "Eurogamer",
       "title": "With the results in, GTA 6 is the big winner of this year's The Game Awards, and it's technically the show's biggest winner yet",
       "summary": "More specifically, Rockstar's billion dollar crime caper secured the top spot across eight categories: GTA 6 won Game of the Year, Best Game Direction, Best Narrative, Best Score & Music, Best Audio Design, Best Action/Adventure Game, and was the top pick for the Player's Voice award. Additionally, Manni L. Perez wa…",
@@ -140,59 +188,11 @@
     },
     {
       "lead": false,
-      "src": "GameSpot",
-      "title": "GTA 6 Is Now The Biggest Winner In TGA History, But With A Big Asterisk",
-      "summary": "Rockstar's GTA 6 won eight total awards at The Game Awards , including overall Game of the Year. Combined with GTA 6's wins for Most Anticipated Game in 2024 and 2025, GTA 6 is now the most celebrated game in the history of the show, surpassing Clair Obscur: Expedition 33, which won nine awards in 2025. The record f…",
-      "url": "https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk/",
-      "date": "2026-12-11T14:13:12.000Z"
-    },
-    {
-      "lead": false,
       "src": "Eurogamer",
       "title": "Vote now to have your say in Eurogamer readers' top 50 games of 2026",
       "summary": "Somehow another year has passed, and what a year in gaming it's been! A year mostly defined by GTA 6 , perhaps, whose juggernaut impact was felt well before its eventual arrival this November. But as all-consuming as GTA 6 was, there's been plenty of other good stuff too. Read more",
       "url": "https://www.eurogamer.net/vote-now-eurogamer-readers-top-50-games-of-2026",
       "date": "2026-12-11T09:00:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "The Game Awards 2026 live report - all the big game reveals while GTA 6 maybe wins everything",
-      "summary": "Prepare your pots of coffee, it's The Game Awards 2026, which takes place tonight at an ungodly hour for Europeans (though a more palatable time if you're in the Americas) and we'll be covering the news and announcements live as they happen, right here. Read more",
-      "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
-      "date": "2026-12-10T12:55:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "GTA 6 Online reportedly won't come until summer 2027 at the earliest, unlike GTA 5 and Red Dead Redemption 2's quick turnarounds",
-      "summary": "Don't expect GTA 6 Online to come out until next summer at the earliest, according to a new report. Read more",
-      "url": "https://www.eurogamer.net/gta-6-online-summer-2027",
-      "date": "2026-12-09T20:19:10.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "The big GTA 6 interview: how Rockstar Games made a modern classic",
-      "summary": "If you want an idea of what kind of developer Rockstar Games might be, consider the backflip. Amongst all the breathless hype following GTA 6 's big Netflix gameplay debut in August of this year, there was one, frankly very silly nitpick that began to emerge. Some players took issue with a blink-and-you'll-miss-it m…",
-      "url": "https://www.eurogamer.net/big-gta-6-interview-rockstar-games-rob-nelson",
-      "date": "2026-12-09T12:02:10.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "It's now possible to play GTA 6 on Samsung TVs without owning a console",
-      "summary": "Up until this point, owning a gaming console was the only way to play Grand Theft Auto 6 . While you could stream the game through the cloud on Xbox consoles - including last-gen console Xbox One - there was no way to stream it to other devices. Read more",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
-      "date": "2026-12-09T11:33:50.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "GTA 6's third big patch brings more autosave updates and critical mission fixes",
-      "summary": "Rockstar just released a new Grand Theft Auto 6 patch to address even more auto save bugs, and crucially, tackle several progress blockers in some of the game's biggest missions. Read more",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
-      "date": "2026-12-08T12:21:30.000Z"
     }
   ]
 }
