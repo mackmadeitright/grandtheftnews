@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:56:01.780Z",
+  "updated": "2026-12-17T05:37:33.274Z",
   "count": 24,
   "items": [
     {
@@ -172,14 +172,6 @@
     },
     {
       "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 studio head: \"There is a lot of gameplay on the table still with Grand Theft Auto\"",
-      "summary": "Rob Nelson looks to the series' future",
-      "url": "https://www.gamesradar.com/games/quote-of-the-day-from-gta-6-studio-head-there-is-a-lot-of-gameplay-on-the-table-still-with-grand-theft-auto/",
-      "date": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "lead": false,
       "src": "GameSpot",
       "title": "GTA 6’s Crudest Achievement Is Getting Xbox Players Banned",
       "summary": "GTA 6 players on Xbox might want to set their profiles to private, as completing Chapter 2 could earn you a two-day ban. Apparently thanks to AI moderation tools not working as intended, players who unlocked the \"Tits Ass Drug Money\" achievement found that little triumph was shared online publicly by default, which…",
@@ -193,6 +185,14 @@
       "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar . They were marched from the office - 31 from Rockstar North in Scotland - without much explanation, and it's their retaliatory legal action against Rockstar that has made headlines ever since. Read more",
       "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
       "date": "2026-12-15T15:43:10.000Z"
+    },
+    {
+      "lead": false,
+      "src": "PC Gamer",
+      "title": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
+      "summary": "Sevenfold was paid by Rockstar for music and likeness, but \"it hasn't shown up yet\".",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band/",
+      "date": "2026-12-15T15:00:46.000Z"
     }
   ]
 }
