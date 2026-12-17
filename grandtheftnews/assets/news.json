@@ -1,14 +1,22 @@
 {
-  "updated": "2026-12-17T05:37:33.274Z",
+  "updated": "2026-12-17T12:48:02.648Z",
   "count": 24,
   "items": [
     {
       "lead": true,
-      "src": "Polygon",
-      "title": "Tattoo parlor locations and options in GTA 6",
-      "summary": "GTA 6's tattoo parlors offer a wide variety of ink and piercings. Here's where to find every tattoo parlor in GTA 6",
-      "url": "https://www.polygon.com/gta-6-tattoo-parlor-locations-options/",
-      "date": "2026-12-16T22:33:43.000Z"
+      "src": "GamesRadar",
+      "title": "How to find a Golden Fox in GTA 6",
+      "summary": "For one of Bret's Target Deck hunting missions in GTA 6, you need to bag a Golden Fox",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-golden-fox/",
+      "date": "2026-12-17T12:13:06.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "GTA 6 Peggy Actor Steals Her Own Mobility Scooter and Gets Scared by an Iguana",
+      "summary": "Cheryl Stern, the actor behind Peggy in GTA 6, has shared a clip of herself playing the game. In the clip, she found the side mission involving her and laughed while robbing her character’s mobility scooter.",
+      "url": "https://www.ign.com/articles/gta-6-peggy-actor-steals-her-own-mobility-scooter",
+      "date": "2026-12-17T11:19:38.000Z"
     },
     {
       "lead": false,
@@ -140,14 +148,6 @@
     },
     {
       "lead": false,
-      "src": "IGN",
-      "title": "Missing Chapter 1's Carefree Vibe in GTA 6? That's the Point",
-      "summary": "The sedate pacing at the start of GTA 6 is a perfect onramp to the Bonnie & Clyde relationship between Jason and Lucia.",
-      "url": "https://www.ign.com/articles/missing-chapter-1s-carefree-vibe-in-gta-6-thats-the-point",
-      "date": "2026-12-16T10:13:06.000Z"
-    },
-    {
-      "lead": false,
       "src": "GameSpot",
       "title": "GTA 6 Gets A $10 Discount On PS5",
       "summary": "Rockstar's Grand Theft Auto 6 is the biggest game in the world right now, and it's also now on sale for the first time, at least on PlayStation 5. Amazon's Woot is currently selling the PS5 edition for $70, which is $10 off its normal $80 price point. One key thing to know about this deal, however, is that it includ…",
@@ -161,14 +161,6 @@
       "summary": "Daniel Vogel, chief operating officer at Epic, believes the recent release of OpenAI's GPT-6.3 Astra model represents \"a fundamental shift in artistic expression.\"",
       "url": "https://www.pcgamer.com/software/ai/epic-games-exec-says-gta-6-style-games-are-not-out-of-the-reach-of-ai-humans-are-only-needed-for-validation-of-fun-and-thatd-probably-only-take-a-few-months/",
       "date": "2026-12-15T20:18:58.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "There are at least 35 crimes in GTA 6 and 13 of them are brand-new to the series",
-      "summary": "Yes, speeding is now a crime",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/there-are-at-least-35-crimes-in-gta-6-and-13-of-them-are-brand-new-to-the-series/",
-      "date": "2026-12-15T18:23:12.000Z"
     },
     {
       "lead": false,
@@ -193,6 +185,14 @@
       "summary": "Sevenfold was paid by Rockstar for music and likeness, but \"it hasn't shown up yet\".",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band/",
       "date": "2026-12-15T15:00:46.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GameSpot",
+      "title": "CD Projekt Red Wants The Witcher 4 To Be Bigger In All The Right Ways",
+      "summary": "The bar for open-world games rose with the release of Grand Theft Auto 6 this year, but if any studio is ready to meet that challenge head-on, it's The Witcher 4 developer CD Projekt Red. In November, CDPR joint CEO Michał Nowakowski spoke about how GTA 6 had been a source of inspiration , hoping fans will feel The…",
+      "url": "https://www.gamespot.com/articles/cd-projekt-red-wants-the-witcher-4-to-be-bigger-in-all-the-right-ways/",
+      "date": "2026-12-15T13:05:29.000Z"
     }
   ]
 }
