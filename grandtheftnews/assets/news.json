@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-18T00:22:09.813Z",
+  "updated": "2026-12-18T09:22:31.407Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "GamesRadar",
+      "title": "The Witcher 4 leads say they're \"in awe\" of GTA 6, but they're not comparing themselves to Rockstar",
+      "summary": "\"We can't do everything, so let's do the things that are most important\"",
+      "url": "https://www.gamesradar.com/games/the-witcher/we-are-not-comparing-ourselves-to-gta-6-the-witcher-4-leads-say-theyre-in-awe-of-rockstars-opus-but-its-about-picking-our-battles/",
+      "date": "2026-12-18T00:19:57.000Z"
+    },
+    {
+      "lead": false,
       "src": "IGN",
       "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
       "summary": "Rockstar Games is officially teaming up with Sideshow for a mysterious new line of GTA 6 collectibles.",
@@ -25,14 +33,6 @@
       "summary": "The Homestead mod pulls GTA 6 a little closer to The Sims with new options for players to spend money and decorate",
       "url": "https://www.polygon.com/gta-6-homestead-mod-buy-apartment-houses-properties-adopt-pet-pc/",
       "date": "2026-12-17T18:46:49.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "Should Lucia accept the steroids during 'Making Gainz' in GTA 6?",
-      "summary": "Here's what will happen if you accept or refuse steroids in GTA 6's 'Making Gainz' mission",
-      "url": "https://www.polygon.com/gta-6-making-gainz-steroids-accept-or-refuse/",
-      "date": "2026-12-17T18:36:32.000Z"
     },
     {
       "lead": false,
@@ -172,14 +172,6 @@
     },
     {
       "lead": false,
-      "src": "IGN",
-      "title": "'Sit Tight for the Official PC Version' — Nexus Mods Calls for Patience as GTA 6 Mod Clips Go Viral Across Social Media",
-      "summary": "Nexus Mods has encouraged users to wait for an official GTA 6 PC port instead of messing with unofficial AI-generated ports of Rockstar’s open-world crime-’em-up. The recommendation comes as clips of modded GTA 6 gameplay go viral across social media.",
-      "url": "https://www.ign.com/articles/nexus-mods-encourages-gta-6-pc-patience",
-      "date": "2026-12-17T13:25:05.000Z"
-    },
-    {
-      "lead": false,
       "src": "GamesRadar",
       "title": "How to find a Golden Fox in GTA 6",
       "summary": "For one of Bret's Target Deck hunting missions in GTA 6, you need to bag a Golden Fox",
@@ -193,6 +185,14 @@
       "summary": "\"It's a great game. I enjoyed it.\"",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
       "date": "2026-12-16T16:30:39.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GameSpot",
+      "title": "People Are Using Sticky-Bomb-Covered Deer As Weapons In GTA 6, And It’s Carnage",
+      "summary": "There are certain areas in Grand Theft Auto 6 where you can't draw a weapon. Some of those include safe houses, bars, and nightclubs. Now, a video showing a pretty inventive workaround is making the rounds on social media, and the results are equal parts hilarious and chaotic. It's important to note at this point th…",
+      "url": "https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage/",
+      "date": "2026-12-16T16:14:06.000Z"
     }
   ]
 }
