@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-18T21:49:31.852Z",
+  "updated": "2026-12-19T04:52:20.473Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "Kotaku",
+      "title": "GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me",
+      "summary": "Rockstar auto-know better, but GTA 6 ’s races suck",
+      "url": "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852",
+      "date": "2026-12-18T23:00:46.000Z"
+    },
+    {
+      "lead": false,
       "src": "GamesRadar",
       "title": "Hacker turns GTA 6's in-game console into a real PS2 emulator so Jason can play Vice City Stories",
       "summary": "PS6SX2 is coming to JoySystem",
@@ -113,14 +121,6 @@
       "summary": "\"We can't do everything, so let's do the things that are most important\"",
       "url": "https://www.gamesradar.com/games/the-witcher/we-are-not-comparing-ourselves-to-gta-6-the-witcher-4-leads-say-theyre-in-awe-of-rockstars-opus-but-its-about-picking-our-battles/",
       "date": "2026-12-18T00:19:57.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "Rockstar Teams Up With Sideshow for GTA 6 Collectibles, RSVP List Now Open",
-      "summary": "Rockstar Games is officially teaming up with Sideshow for a mysterious new line of GTA 6 collectibles.",
-      "url": "https://www.ign.com/articles/rockstar-teams-up-with-sideshow-for-gta-6-collectibles-rsvp-list-now-open",
-      "date": "2026-12-17T22:14:34.000Z"
     },
     {
       "lead": false,
