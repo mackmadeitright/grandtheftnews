@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-20T11:55:47.580Z",
+  "updated": "2026-12-20T17:08:39.368Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "IGN",
+      "title": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
+      "summary": "Legendary game designer Ken Levine (BioShock, BioShock Infinite, System Shock 2) works for Take-Two Interactive, parent company of Rockstar Games. And so when I caught up with him following the debut of his new game Judas's new trailer at this year's Game Awards, one of the topics I wanted to ask about was how he fe…",
+      "url": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
+      "date": "2026-12-20T15:05:00.000Z"
+    },
+    {
+      "lead": false,
       "src": "Kotaku",
       "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
       "summary": "With the aid of an SUV and a pile of tires, a now-viral clip shows players how they can register a war machine as if it were any other vehicle",
@@ -185,14 +193,6 @@
       "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar . They were marched from the office - 31 from Rockstar North in Scotland - without much explanation, and it's their retaliatory legal action against Rockstar that has made headlines ever since. Read more",
       "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
       "date": "2026-12-15T15:43:10.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
-      "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling, Grand Theft Auto 6 , are not out of the reach for the tech. Read more",
-      "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
-      "date": "2026-12-15T11:28:50.000Z"
     }
   ]
 }
