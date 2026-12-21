@@ -1,14 +1,38 @@
 {
-  "updated": "2026-12-21T05:10:41.902Z",
+  "updated": "2026-12-21T14:52:21.052Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "PC Gamer",
+      "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
+      "summary": "\"It's very tricky when you're in AAA to be innovative because the cost structure is so high.\"",
+      "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
+      "date": "2026-12-21T14:17:21.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "How to get a perfect run in the VCIA Takedown in GTA 6",
+      "summary": "The GTA 6 airport heist is far easier to get a perfect run on than the Cartel Heist",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vcia-takedown/",
+      "date": "2026-12-21T14:05:51.000Z"
+    },
+    {
+      "lead": false,
       "src": "IGN",
-      "title": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
-      "summary": "Legendary game designer Ken Levine (BioShock, BioShock Infinite, System Shock 2) works for Take-Two Interactive, parent company of Rockstar Games. And so when I caught up with him following the debut of his new game Judas's new trailer at this year's Game Awards, one of the topics I wanted to ask about was how he fe…",
-      "url": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
-      "date": "2026-12-20T15:05:00.000Z"
+      "title": "Inside the Rapidly Evolving World of GTA 6 Speedrunning",
+      "summary": "The tricks and glitches speedrunners are using to blast through GTA 6 as fast as possible.",
+      "url": "https://www.ign.com/articles/inside-the-rapidly-evolving-world-of-gta-6-speedrunning",
+      "date": "2026-12-21T13:21:40.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Polygon",
+      "title": "The 50 Best Video Games of 2026",
+      "summary": "Despite the Grand Theft Auto 6 of it all, 2026 was a pivotal year for new games, where creativity stood out more than ever.",
+      "url": "https://www.polygon.com/best-games-2026/",
+      "date": "2026-12-21T11:01:17.000Z"
     },
     {
       "lead": false,
@@ -36,14 +60,6 @@
     },
     {
       "lead": false,
-      "src": "Kotaku",
-      "title": "GTA 6′s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
-      "summary": "Keep in mind that all of these mods are built on top of a version of GTA 6 that was vibe-coded from a leaked Xbox build",
-      "url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
-      "date": "2026-12-18T18:30:03.000Z"
-    },
-    {
-      "lead": false,
       "src": "GamesRadar",
       "title": "Where to scan No Flusher Tags in GTA 6 to solve the conspiracy and unlock Andrew Node's supercar",
       "summary": "Scanning GTA 6 No Flusher Tags sends you further down the DNA conspiracy rabbit hole but gives you access to one of the best cars",
@@ -68,14 +84,6 @@
     },
     {
       "lead": false,
-      "src": "GamesRadar",
-      "title": "How to get a Truffade Thrax in GTA 6 for Randy and yourself",
-      "summary": "Here are three ways to get a Truffade Thrax in Grand Theft Auto 6",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/",
-      "date": "2026-12-18T16:14:05.000Z"
-    },
-    {
-      "lead": false,
       "src": "GameSpot",
       "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
       "summary": "Rockstar's GTA 6 was the biggest video game launch in US history and the No. 1 best-selling game in November 2026. The game's predecessor, GTA 5, also saw a sales spike in November, surging up the charts, possibly due to its lower price. GTA 5 rose from No. 18 in October 2026 to No. 9 in November. Circana's Mat Pisc…",
@@ -97,22 +105,6 @@
       "summary": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the game. While the race to get the leaked Xbox Series X|S version of GTA 6 working smoothly on PC is still ongoing, modders have also been using…",
       "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
       "date": "2026-12-18T13:27:06.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "Should you buy a PlayStation Portal for GTA 6?",
-      "summary": "The PS5 is incredibly difficult to get your hands on right now, but is the PlayStation Portal a worthy alternative?",
-      "url": "https://www.gamesradar.com/hardware/handhelds/should-you-buy-a-playstation-portal-for-gta-6/",
-      "date": "2026-12-18T12:56:48.000Z"
-    },
-    {
-      "lead": false,
-      "src": "PC Gamer",
-      "title": "The first 10 GTA 6 mods we want when it comes to PC",
-      "summary": "Fully unlocked cheats, restrictions removed from photomode, and more mods we hope to see after the GTA 6 PC launch.",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mods/",
-      "date": "2026-12-17T19:28:13.000Z"
     },
     {
       "lead": false,
@@ -164,14 +156,6 @@
     },
     {
       "lead": false,
-      "src": "GameSpot",
-      "title": "People Are Using Sticky-Bomb-Covered Deer As Weapons In GTA 6, And It’s Carnage",
-      "summary": "There are certain areas in Grand Theft Auto 6 where you can't draw a weapon. Some of those include safe houses, bars, and nightclubs. Now, a video showing a pretty inventive workaround is making the rounds on social media, and the results are equal parts hilarious and chaotic. It's important to note at this point th…",
-      "url": "https://www.gamespot.com/articles/people-are-using-sticky-bomb-covered-deer-as-weapons-in-gta-6-and-its-carnage/",
-      "date": "2026-12-16T16:14:06.000Z"
-    },
-    {
-      "lead": false,
       "src": "Eurogamer",
       "title": "Grand Theft Auto 6 is no mockery of \"weird Florida\" - it's a loving homage",
       "summary": "Bud is a star-gazer, a space-dreamer, a UFO-spotter. You find him driving about Lummox and Kelly County, but only after the sun has gone down. I encountered him in a car park near Dawson Dam, perched on top of his pick-up truck, chugging beers and ripping a bong. He was enraptured by the twinklingly perfect night sk…",
@@ -193,6 +177,22 @@
       "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar . They were marched from the office - 31 from Rockstar North in Scotland - without much explanation, and it's their retaliatory legal action against Rockstar that has made headlines ever since. Read more",
       "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
       "date": "2026-12-15T15:43:10.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
+      "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling, Grand Theft Auto 6 , are not out of the reach for the tech. Read more",
+      "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+      "date": "2026-12-15T11:28:50.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+      "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2 . And - after director Naoki Hamaguchi hinted that the game might need roughly 200GB on your SSD - t…",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "date": "2026-12-15T11:07:40.000Z"
     }
   ]
 }
