@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-23T05:45:30.543Z",
+  "updated": "2026-12-23T13:31:29.364Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "IGN",
+      "title": "GTA 6 Boobie Ike Actor Says He's Received Death Threats for the Way His Character Treats Lucia",
+      "summary": "GTA 6's Mike Forbs is the latest actor to receive hate messages over the actions of the fictional character he portrays.",
+      "url": "https://www.ign.com/articles/gta-6-actor-harassment-bookie-ike-mike-forbs",
+      "date": "2026-12-23T11:30:45.000Z"
+    },
+    {
+      "lead": false,
       "src": "GamesRadar",
       "title": "GTA 6 is \"a once in a generation title,\" says Fable creator Peter Molyneux: \"I am blown away\"",
       "summary": "\"To make so many systems sing together and a world so fully realised is a massive achievement\"",
@@ -116,14 +124,6 @@
     },
     {
       "lead": false,
-      "src": "Kotaku",
-      "title": "Japanese Industry Figures Choose Ocarina Of Time Over GTA 6 As Game Of The Year",
-      "summary": "Famitsu' s yearly ballot of the Japanese games industry puts Rockstar's epic in second place",
-      "url": "https://kotaku.com/japanese-industry-award-zelda-ocarina-of-time-gta6-game-of-the-year-2001011830",
-      "date": "2026-12-22T11:00:29.000Z"
-    },
-    {
-      "lead": false,
       "src": "IGN",
       "title": "The GTA 6 Mapping Project Is Over, but for the People Behind It, the Work Has Only Just Begun",
       "summary": "Now GTA 6 is out, what will the army of people who worked for years to piece together its map ahead of launch do next? We spoke to them to find out.",
@@ -145,22 +145,6 @@
       "summary": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game. Read more",
       "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
       "date": "2026-12-22T09:55:40.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 is the first \"truly next-gen\" game for PS5 and Xbox Series X, says BioShock creator",
-      "summary": "\"if you don't take risks, then the consumer doesn't care\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-the-first-truly-next-gen-game-says-bioshock-creator-as-ps5-and-xbox-series-x-struggled-to-find-that-feeling/",
-      "date": "2026-12-21T17:28:08.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 players plead with Rockstar: please make the cops do their job",
-      "summary": "Vice City's finest are clearly more concerned with Jason and Lucia",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-plead-with-rockstar-please-make-the-cops-do-their-job/",
-      "date": "2026-12-21T16:40:34.000Z"
     },
     {
       "lead": false,
@@ -193,6 +177,22 @@
       "summary": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City. From being a remorseless six-star criminal to pretending that you're the Punisher , all the tools you need to enjoy this third space are waiting to be discovered, and for s…",
       "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
       "date": "2026-12-18T17:11:37.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GameSpot",
+      "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
+      "summary": "Rockstar's GTA 6 was the biggest video game launch in US history and the No. 1 best-selling game in November 2026. The game's predecessor, GTA 5, also saw a sales spike in November, surging up the charts, possibly due to its lower price. GTA 5 rose from No. 18 in October 2026 to No. 9 in November. Circana's Mat Pisc…",
+      "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
+      "date": "2026-12-18T14:54:50.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GameSpot",
+      "title": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
+      "summary": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the game. While the race to get the leaked Xbox Series X|S version of GTA 6 working smoothly on PC is still ongoing, modders have also been using…",
+      "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
+      "date": "2026-12-18T13:27:06.000Z"
     }
   ]
 }
