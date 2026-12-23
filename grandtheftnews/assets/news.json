@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-22T22:54:57.827Z",
+  "updated": "2026-12-23T05:45:30.543Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "GamesRadar",
+      "title": "GTA 6 is \"a once in a generation title,\" says Fable creator Peter Molyneux: \"I am blown away\"",
+      "summary": "\"To make so many systems sing together and a world so fully realised is a massive achievement\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneux-i-am-blown-away/",
+      "date": "2026-12-23T00:49:47.000Z"
+    },
+    {
+      "lead": false,
+      "src": "PC Gamer",
+      "title": "The 6 things we want most from GTA 6 Online",
+      "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
+      "date": "2026-12-23T00:18:56.000Z"
+    },
+    {
+      "lead": false,
       "src": "Polygon",
       "title": "Where to find the ghost cats and pet cemetary in GTA 6",
       "summary": "GTA 6's ghost cats are part of its Pet Sematary Easter egg. Here's where to find the ghost cats in GTA 6 and what to do at the pet cemetery",
@@ -57,14 +73,6 @@
       "summary": "\"If anybody's going to do it right, it's studios like Rockstar\"",
       "url": "https://www.gamesradar.com/games/red-dead/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockstar-will-have-to-use-ai-to-fast-track-it/",
       "date": "2026-12-22T19:20:12.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "Grand Theft Auto 6 Officially Expands With a Surprise New Release",
-      "summary": "Rockstar has announced GTA 6 action figures coming from Sideshow collectibles",
-      "url": "https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles/",
-      "date": "2026-12-22T19:04:33.000Z"
     },
     {
       "lead": false,
@@ -177,14 +185,6 @@
       "summary": "\"It's very tricky when you're in AAA to be innovative because the cost structure is so high.\"",
       "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
       "date": "2026-12-21T14:17:21.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "How to get a perfect run in the VCIA Takedown in GTA 6",
-      "summary": "The GTA 6 airport heist is far easier to get a perfect run on than the Cartel Heist",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vcia-takedown/",
-      "date": "2026-12-21T14:05:51.000Z"
     },
     {
       "lead": false,
