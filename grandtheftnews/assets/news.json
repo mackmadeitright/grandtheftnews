@@ -1,9 +1,49 @@
 {
-  "updated": "2026-12-23T20:32:18.711Z",
+  "updated": "2026-12-24T01:18:13.886Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "Polygon",
+      "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
+      "summary": "Volvy's Adventure: Reslimed started as a Devolver Digital joke tweet that went head to head with Grand Theft Auto 6's historic release date.",
+      "url": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/",
+      "date": "2026-12-24T01:00:17.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
+      "summary": "How GTA 6 puts the auto in Grand Theft Auto better than any other game in the series.",
+      "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
+      "date": "2026-12-23T22:49:53.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video",
+      "summary": "Turns out the real Lucia is just as cool and awesome as the one you hung out with in Vice City",
+      "url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
+      "date": "2026-12-23T21:50:23.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Polygon",
+      "title": "GTA 6's Lucia and Travis Scott Just Gave Fans a Taste of a GTA Movie",
+      "summary": "Manni Perez assumes the role of GTA 6's Lucia for the ‘Burn This Shit Down’ MV",
+      "url": "https://www.polygon.com/gta-6-travis-scott-burn-this-shit-down-full-music-video-mv-manni-perez-lucia/",
+      "date": "2026-12-23T20:47:27.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video",
+      "summary": "Lucia actress Manni L. Perez has reprised her GTA 6 role in a newly released music video of Travis Scott's \"Burn This S**t Down.\"",
+      "url": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
+      "date": "2026-12-23T20:40:43.000Z"
+    },
+    {
+      "lead": false,
       "src": "GamesRadar",
       "title": "Game devs can't get over the NPCs in GTA 6: \"Like actual people you meet on the streets of a city\"",
       "summary": "Random people in Grand Theft Auto 6 are better than some side characters",
@@ -17,14 +57,6 @@
       "summary": "Here's how to complete the four horses mystery in GTA 6 and where to find the clues to solve it.",
       "url": "https://www.polygon.com/gta-6-four-horses-mystery-monument-leonidan-supremacy/",
       "date": "2026-12-23T19:23:08.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "Which VIP guests should you pick during 'Headliners' in GTA 6?",
-      "summary": "Here's a breakdown on which VIPs are the best choices in the GTA 6 \"Headliners\" mission.",
-      "url": "https://www.polygon.com/gta-6-headliners-vip-club-guests-who-to-pick/",
-      "date": "2026-12-23T17:05:16.000Z"
     },
     {
       "lead": false,
@@ -73,30 +105,6 @@
       "summary": "Rockstar Games has shed some light on its decision to bring back a key legacy character in GTA 6.",
       "url": "https://www.ign.com/articles/rockstar-explains-why-it-brought-back-that-character-in-gta-6s-story",
       "date": "2026-12-22T21:04:15.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working",
-      "summary": "Rockstar Games attempted to have GTA 6's endgame take place after the events of the main story, but felt it wasn't working.",
-      "url": "https://www.ign.com/articles/rockstar-reveals-it-tried-to-have-gta-6s-endgame-extend-past-the-final-mission-but-it-wasnt-working",
-      "date": "2026-12-22T21:01:23.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "Cara Delevingne Loves GTA 6 So Much That She's Played 55 Hours, Even Taking Her PS5 on Flights for Work",
-      "summary": "Model, actress, and singer-songwriter Cara Delevingne is a big GTA 6 fan, saying she’s sunk 55 hours into the game despite her hectic schedule as an A-List star.",
-      "url": "https://www.ign.com/articles/cara-delevingne-loves-gta-6-so-much-that-shes-played-55-hours-even-taking-her-ps5-on-flights-for-work",
-      "date": "2026-12-22T20:04:12.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Kotaku",
-      "title": "Let’s All Jam Out To The 10 Best Needle-Drop Moments In GTA 6",
-      "summary": "Don't blame me if some of these songs get stuck in your head again!",
-      "url": "https://kotaku.com/lets-all-jam-out-to-the-10-best-needle-drop-moments-in-gta-6-2001012296",
-      "date": "2026-12-22T19:35:29.000Z"
     },
     {
       "lead": false,
@@ -185,14 +193,6 @@
       "summary": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the game. While the race to get the leaked Xbox Series X|S version of GTA 6 working smoothly on PC is still ongoing, modders have also been using…",
       "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
       "date": "2026-12-18T13:27:06.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
-      "summary": "Grand Theft Auto 6 was not only the best-selling video in the US in November 2026 - and the best-selling title released in 2026 altogether - it also broke industry records by claiming the biggest video game launch in US history , based on dollar sales. Read more",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-      "date": "2026-12-17T14:00:00.000Z"
     }
   ]
 }
