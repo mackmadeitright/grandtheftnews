@@ -1,14 +1,30 @@
 {
-  "updated": "2026-12-24T10:02:55.605Z",
+  "updated": "2026-12-24T18:36:59.767Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "GamesRadar",
+      "title": "GTA San Andreas technical director: \"We were just trying to stay ahead of the pack\"",
+      "summary": "Obbe Vermeij doesn't think Rockstar was an industry leader in the early '00s",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/quote-of-the-day-from-gta-san-andreas-technical-director-we-were-just-trying-to-stay-ahead-of-the-pack/",
+      "date": "2026-12-24T18:00:00.000Z"
+    },
+    {
+      "lead": false,
       "src": "Polygon",
-      "title": "GTA 6’s most unlikely rival didn’t even exist when it challenged Rockstar",
-      "summary": "Volvy's Adventure: Reslimed started as a Devolver Digital joke tweet that went head to head with Grand Theft Auto 6's historic release date.",
-      "url": "https://www.polygon.com/volvys-adventure-reslimed-gta-6-gag-devolver-digital/",
-      "date": "2026-12-24T01:00:17.000Z"
+      "title": "The 25 Best PS5 Games in 2026",
+      "summary": "What are the best PlayStation 5 games? From GTA 6 to Star Wars: Galactic Racer, here are our favorite games to play on the Sony PS5.",
+      "url": "https://www.polygon.com/best-ps5-playstation-5-games-dec-2026/",
+      "date": "2026-12-24T16:28:09.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "All the GTA 6 Christmas easter eggs to enjoy this holiday",
+      "summary": "There are a few GTA 6 holiday secrets hidden around Leonida, so here's where to find them all",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-christmas/",
+      "date": "2026-12-24T12:05:38.000Z"
     },
     {
       "lead": false,
@@ -84,38 +100,6 @@
     },
     {
       "lead": false,
-      "src": "GamesRadar",
-      "title": "Red Dead Redemption 3 has \"probably\" been in the works \"for a while,\" says ex-GTA 5 dev",
-      "summary": "\"If anybody's going to do it right, it's studios like Rockstar\"",
-      "url": "https://www.gamesradar.com/games/red-dead/red-dead-redemption-3-has-probably-been-in-the-works-for-a-while-says-ex-gta-5-dev-who-thinks-rockstar-will-have-to-use-ai-to-fast-track-it/",
-      "date": "2026-12-22T19:20:12.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "How to trigger the GTA 6 Satan encounter and go to Hell",
-      "summary": "Here's how to find the Hell House in GTA 6 and begin the secret Devil encounter",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/",
-      "date": "2026-12-22T17:41:22.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "Where to find the Peewees Billboards in GTA 6 to get a unique outfit and free food",
-      "summary": "A Snapmatic competition for Mr Enigma asks you to locate GTA 6 Peewees Billboards, with a special cap and t-shirt as your prize",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-peewees-billboards/",
-      "date": "2026-12-22T17:39:17.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6's final safehouse is \"poetic beauty,\" Rockstar lead says, because \"it's got everything\" except \"your freedom\"",
-      "summary": "\"it’s got everything that a selfish GTA player would want\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-final-safehouse-is-poetic-beauty-rockstar-lead-says-because-its-got-everything-except-your-freedom/",
-      "date": "2026-12-22T17:35:47.000Z"
-    },
-    {
-      "lead": false,
       "src": "Eurogamer",
       "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
       "summary": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game. Read more",
@@ -137,14 +121,6 @@
       "summary": "One of the most veteran and esteemed game developers working today, BioShock creator Ken Levine, has reacted to the immense critical and commercial success of Rockstar's GTA 6 . He said in an interview that the games released during this console generation have \"struggled to feel next-gen,\" but not GTA 6. \"I love th…",
       "url": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
       "date": "2026-12-21T14:37:13.000Z"
-    },
-    {
-      "lead": false,
-      "src": "PC Gamer",
-      "title": "BioShock creator says that Grand Theft Auto 6 'clearly knocked it out the park' after this generation 'has struggled to feel next-gen'",
-      "summary": "\"It's very tricky when you're in AAA to be innovative because the cost structure is so high.\"",
-      "url": "https://www.pcgamer.com/gaming-industry/bioshock-creator-says-that-grand-theft-auto-6-clearly-knocked-it-out-the-park-after-this-generation-has-struggled-to-feel-next-gen/",
-      "date": "2026-12-21T14:17:21.000Z"
     },
     {
       "lead": false,
@@ -193,6 +169,30 @@
       "summary": "Bud is a star-gazer, a space-dreamer, a UFO-spotter. You find him driving about Lummox and Kelly County, but only after the sun has gone down. I encountered him in a car park near Dawson Dam, perched on top of his pick-up truck, chugging beers and ripping a bong. He was enraptured by the twinklingly perfect night sk…",
       "url": "https://www.eurogamer.net/grand-theft-auto-6-weird-florida-loving-homage",
       "date": "2026-12-16T12:55:30.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "Between the record-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
+      "summary": "The Game Awards 2026 showed that there's still a big appetite for single-player games. With Grand Theft Auto 6 taking home the vast majority of awards it was nominated for - and multiple developers speaking on the continued appeal of single player experiences - it felt like a rallying cry for developers watching in…",
+      "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
+      "date": "2026-12-16T11:40:30.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
+      "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar . They were marched from the office - 31 from Rockstar North in Scotland - without much explanation, and it's their retaliatory legal action against Rockstar that has made headlines ever since. Read more",
+      "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+      "date": "2026-12-15T15:43:10.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
+      "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling, Grand Theft Auto 6 , are not out of the reach for the tech. Read more",
+      "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
+      "date": "2026-12-15T11:28:50.000Z"
     }
   ]
 }
