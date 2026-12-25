@@ -1,22 +1,30 @@
 {
-  "updated": "2026-12-24T18:36:59.767Z",
+  "updated": "2026-12-25T01:12:01.323Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "Polygon",
+      "title": "How to get the cursed knife from the ghost ship Easter egg in GTA 6",
+      "summary": "The ghost ship Easter egg in GTA 6 takes you on a short trip into the sea, and you'll earn the cursed knife as a reward.",
+      "url": "https://www.polygon.com/gta-6-ghost-ship-cursed-knife-location-easter-egg/",
+      "date": "2026-12-24T21:43:46.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar boss Rob Nelson's favorites",
+      "summary": "\"You can do this thing with dog s***\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/despite-all-of-gta-6s-details-throwing-dog-poop-at-npcs-is-one-rockstar-boss-rob-nelsons-favorites/",
+      "date": "2026-12-24T19:00:00.000Z"
+    },
+    {
+      "lead": false,
       "src": "GamesRadar",
       "title": "GTA San Andreas technical director: \"We were just trying to stay ahead of the pack\"",
       "summary": "Obbe Vermeij doesn't think Rockstar was an industry leader in the early '00s",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/quote-of-the-day-from-gta-san-andreas-technical-director-we-were-just-trying-to-stay-ahead-of-the-pack/",
       "date": "2026-12-24T18:00:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "The 25 Best PS5 Games in 2026",
-      "summary": "What are the best PlayStation 5 games? From GTA 6 to Star Wars: Galactic Racer, here are our favorite games to play on the Sony PS5.",
-      "url": "https://www.polygon.com/best-ps5-playstation-5-games-dec-2026/",
-      "date": "2026-12-24T16:28:09.000Z"
     },
     {
       "lead": false,
@@ -76,27 +84,11 @@
     },
     {
       "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 is \"a once in a generation title,\" says Fable creator Peter Molyneux: \"I am blown away\"",
-      "summary": "\"To make so many systems sing together and a world so fully realised is a massive achievement\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-once-in-a-generation-title-says-fable-creator-peter-molyneux-i-am-blown-away/",
-      "date": "2026-12-23T00:49:47.000Z"
-    },
-    {
-      "lead": false,
       "src": "PC Gamer",
       "title": "The 6 things we want most from GTA 6 Online",
       "summary": "Like proximity chat, proper criminal networks, and absolutely zero flying motorcycles.",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-online/",
       "date": "2026-12-23T00:18:56.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "GTA 6 players sent an actor death threats because his character is \"very disrespectful\" to Lucia",
-      "summary": "\"'Yo, that's my girl'\"",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-players-sent-boobie-ikes-actor-hate-messages-and-death-threats-because-his-character-is-very-disrespectful-to-lucia/",
-      "date": "2026-12-22T22:08:14.000Z"
     },
     {
       "lead": false,
@@ -193,6 +185,14 @@
       "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling, Grand Theft Auto 6 , are not out of the reach for the tech. Read more",
       "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
       "date": "2026-12-15T11:28:50.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
+      "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2 . And - after director Naoki Hamaguchi hinted that the game might need roughly 200GB on your SSD - t…",
+      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
+      "date": "2026-12-15T11:07:40.000Z"
     }
   ]
 }
