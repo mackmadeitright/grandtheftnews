@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-26T09:40:35.404Z",
+  "updated": "2026-12-26T17:36:00.342Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "GamesRadar",
+      "title": "Why GTA 6 is the ultimate argument against AI, according to devs: \"Can only be made by humans\"",
+      "summary": "Game developers examine the long-term impact of Grand Theft Auto 6 on games",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/why-gta-6-is-the-ultimate-argument-against-ai-according-to-devs-a-game-like-this-can-only-be-made-by-humans/",
+      "date": "2026-12-26T17:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "The best secrets in GTA 6 that Rockstar don't tell you about",
+      "summary": "The best hidden missions and secrets in Leonida are all laid out here",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secrets/",
+      "date": "2026-12-26T14:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "Rockstar Games raises hopes for GTA 6 Online's RP servers after trademarking \"SixM\"",
+      "summary": "Potentially a follow-up to GTA Online's FiveM",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm/",
+      "date": "2026-12-26T13:50:19.000Z"
+    },
+    {
+      "lead": false,
       "src": "GamesRadar",
       "title": "Here's the best way to play through every chapter in GTA 6",
       "summary": "GTA 6 is an absolutely colossal game that can be played in lots of different ways",
@@ -65,14 +89,6 @@
       "summary": "Random people in Grand Theft Auto 6 are better than some side characters",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/game-devs-cant-get-over-the-npcs-in-gta-6-these-feel-like-actual-people-you-meet-on-the-streets-of-a-city-and-thats-remarkable/",
       "date": "2026-12-23T20:00:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "The most impressive part of GTA 6, according to other game developers",
-      "summary": "What game devs think of Grand Theft Auto 6",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/the-most-impressive-part-of-gta-6-according-to-other-game-developers-this-will-probably-be-the-last-game-of-its-kind/",
-      "date": "2026-12-23T17:00:00.000Z"
     },
     {
       "lead": false,
@@ -177,22 +193,6 @@
       "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar . They were marched from the office - 31 from Rockstar North in Scotland - without much explanation, and it's their retaliatory legal action against Rockstar that has made headlines ever since. Read more",
       "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
       "date": "2026-12-15T15:43:10.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
-      "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling, Grand Theft Auto 6 , are not out of the reach for the tech. Read more",
-      "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
-      "date": "2026-12-15T11:28:50.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
-      "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2 . And - after director Naoki Hamaguchi hinted that the game might need roughly 200GB on your SSD - t…",
-      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
-      "date": "2026-12-15T11:07:40.000Z"
     }
   ]
 }
