@@ -1,9 +1,41 @@
 {
-  "updated": "2026-12-27T19:34:00.967Z",
+  "updated": "2026-12-28T00:51:33.131Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "IGN",
+      "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+      "summary": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\"",
+      "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+      "date": "2026-12-27T23:28:33.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "YouTuber Plays GTA 6 Off Of A Clearblue Pregnancy Test: ‘I Don’t Think My Dad Knows I Do This’",
+      "summary": "Currently exclusive to consoles, one hacker is opening his mind to alternative, urine-proof devices to run Rockstar's latest masterpiece on",
+      "url": "https://kotaku.com/youtuber-plays-gta-6-off-of-a-clearblue-pregnancy-test-i-dont-think-my-dad-knows-i-do-this-2001013952",
+      "date": "2026-12-27T23:16:29.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Polygon",
+      "title": "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream",
+      "summary": "Now free on Pluto TV, Harmony Korine’s Spring Breakers feels like a cinematic precursor to GTA 6’s neon-soaked Florida crime saga.",
+      "url": "https://www.polygon.com/spring-breakers-gta-6-a24-free-pluto-tv/",
+      "date": "2026-12-27T23:00:17.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "Cal Hampton Actor Bobby Moynihan Was Told To Delete Mocap Selfie By Rockstar: ‘I Took One Picture, One Time’",
+      "summary": "Grand Theft Auto VI's lengthy development fortified a wall of secrecy, which extends well into the selfies taken by its star performers",
+      "url": "https://kotaku.com/cal-hampton-actor-bobby-moynihan-was-told-to-delete-mocap-selfie-by-rockstar-i-took-one-picture-one-time-2001013949",
+      "date": "2026-12-27T22:01:21.000Z"
+    },
+    {
+      "lead": false,
       "src": "GamesRadar",
       "title": "The best games like GTA 6 that you can play right now",
       "summary": "Here are the 10 best games like GTA 6 to play right now if you are waiting for Rockstar's latest title to head to PC, or you're looking for something new",
@@ -73,14 +105,6 @@
       "summary": "How GTA 6 puts the auto in Grand Theft Auto better than any other game in the series.",
       "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
       "date": "2026-12-23T22:49:53.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Kotaku",
-      "title": "Lucia Actor Manni Perez Kicks Ass While Bringing Her GTA 6 Character To Life In New Travis Scott Video",
-      "summary": "Turns out the real Lucia is just as cool and awesome as the one you hung out with in Vice City",
-      "url": "https://kotaku.com/lucia-actor-manni-perez-kicks-ass-while-bringing-her-gta-6-character-to-life-in-new-travis-scott-video-2001013035",
-      "date": "2026-12-23T21:50:23.000Z"
     },
     {
       "lead": false,
@@ -169,30 +193,6 @@
       "summary": "The Game Awards 2026 showed that there's still a big appetite for single-player games. With Grand Theft Auto 6 taking home the vast majority of awards it was nominated for - and multiple developers speaking on the continued appeal of single player experiences - it felt like a rallying cry for developers watching in…",
       "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
       "date": "2026-12-16T11:40:30.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
-      "summary": "A year ago, 34 people were suddenly fired from Grand Theft Auto 6 maker Rockstar . They were marched from the office - 31 from Rockstar North in Scotland - without much explanation, and it's their retaliatory legal action against Rockstar that has made headlines ever since. Read more",
-      "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
-      "date": "2026-12-15T15:43:10.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "Epic Games CCO claims Grand Theft Auto 6 features are not \"out of reach of AI\" as the Fortnite community rebels against genAI",
-      "summary": "Fortnite creator Epic Game's infatuation with generative AI continues, with the company's chief creative officer sharing his belief that even the features powering recent Game Awards 2026 darling, Grand Theft Auto 6 , are not out of the reach for the tech. Read more",
-      "url": "https://www.eurogamer.net/epic-games-cco-grand-theft-auto-6-feature-not-out-of-reach-ai",
-      "date": "2026-12-15T11:28:50.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "Final Fantasy 7 Revelation specs reveal the game needs \"250GB or more\" SSD space, 40GB more than even GTA 6",
-      "summary": "We're closing in on the release date of the final part of the Final Fantasy 7 Remake series, with Final Fantasy 7 Revelation due to launch 8th April, 2027 for Xbox Series X/S, PlayStation 5, PC, and Nintendo Switch 2 . And - after director Naoki Hamaguchi hinted that the game might need roughly 200GB on your SSD - t…",
-      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-specs-250gb-or-more-ssd-gta-6",
-      "date": "2026-12-15T11:07:40.000Z"
     }
   ]
 }
