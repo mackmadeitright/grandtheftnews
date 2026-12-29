@@ -1,30 +1,102 @@
 {
-  "updated": "2026-12-29T06:53:13.719Z",
+  "updated": "2026-12-29T17:04:34.900Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "Kotaku",
+      "title": "Emergency Physicians Ask Rockstar To Remove Hospital Violence From GTA 6: ‘This Is Not A Game, It Is A Reality We Face Every Day’",
+      "summary": "The American College of Emergency Physicians wants in-game hospitals to be ‘protected environments where players cannot engage in violence’",
+      "url": "https://kotaku.com/grand-theft-auto-6-gta6-hospital-mission-scene-violence-2001014480",
+      "date": "2026-12-29T16:30:53.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "Actor Claims Rockstar Stole His Likeness For GTA 6′s Boobie Ike In New Lawsuit",
+      "summary": "Two Boobies",
+      "url": "https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446",
+      "date": "2026-12-29T16:00:03.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vibe Coding His Own Official AI Video Game",
+      "summary": "Days after getting out of jail, Soulja Boy has started vibe coding his own official AI video game — typing prompts that ask for elements lifted straight from GTA 6.",
+      "url": "https://www.ign.com/articles/soulja-boy-vibecode-livestream-rockstar",
+      "date": "2026-12-29T15:20:13.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
+      "summary": "An actor who worked on GTA 6 is suing Rockstar Games , claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor. Read more",
+      "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
+      "date": "2026-12-29T15:14:20.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "GTA 6 Is an Entirely Different World When You Explore It on Foot",
+      "summary": "The world of GTA 6 is amazing, but exploring Leonida and Vice City exclusively on foot reveals all the incredible details that you miss when driving at 100mph.",
+      "url": "https://www.ign.com/articles/gta-6-is-an-entirely-different-world-when-you-explore-it-on-foot",
+      "date": "2026-12-29T15:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "GTA 6 Andy Actor Says Rockstar Put Up Posters Warning the Cast Not to Take Pictures, but Someone Did Anyway",
+      "summary": "Mallory Wu, who played Lucia’s longterm bestie, Andy, in GTA 6, has opened up about what the cast was and wasn't allowed to do, and in the process revealed that Rockstar had to send a reminder to the actors after someone broke NDA.",
+      "url": "https://www.ign.com/articles/gta-6-andy-actor-details-rockstars-strict-nda",
+      "date": "2026-12-29T13:49:33.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Polygon",
+      "title": "PlayStation's Controversial 2026 Ended in the Biggest Win Imaginable",
+      "summary": "Sony killed physical games and fumbled Wolverine and Marathon, but with GTA 6 in its pocket, none of it mattered",
+      "url": "https://www.polygon.com/playstation-sony-2026-gta-6-year-in-review/",
+      "date": "2026-12-29T13:01:20.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "This is the headset I've been enjoying GTA 6 with, but it's not the one I'd recommend to my mates this Christmas",
+      "summary": "SteelSeries' top headset might be the best for GTA 6 on paper, but it's far from the model I'd recommend to most players asking me over the holidays.",
+      "url": "https://www.gamesradar.com/hardware/headsets-headphones/this-is-the-headset-ive-been-enjoying-gta-6-with-but-its-not-the-one-id-recommend-to-my-mates-this-christmas/",
+      "date": "2026-12-29T13:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
+      "summary": "Cal Hampton actor Bobby Moynihan says Rockstar told him to delete a selfie he took while wearing a motion bodysuit. He had taken the photo while working on the game, but waited until GTA 6 was out before sharing it online.",
+      "url": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
+      "date": "2026-12-29T10:18:43.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "My favourite moment of the year was the worst part of GTA 6",
+      "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris defends an aftergame that made him wonderfully miserable. Read more",
+      "url": "https://www.eurogamer.net/gta-6-best-of-2026",
+      "date": "2026-12-29T10:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "RPG dev hopes GTA 6 lead Jason seriously helps some young men \"learn to respect women\"",
+      "summary": "\"It's part of life, and they've reflected it super well\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rpg-dev-hopes-gta-6-lead-jason-seriously-helps-some-young-men-learn-to-respect-women/",
+      "date": "2026-12-29T08:00:00.000Z"
+    },
+    {
+      "lead": false,
       "src": "IGN",
       "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
       "summary": "Actor George Anthony Richardson has sued Rockstar Games, alleging the developer used his likeness in GTA 6 for Boobie.",
       "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
       "date": "2026-12-29T00:02:58.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
-      "summary": "The American College of Emergency Physicians is urging Rockstar to make GTA 6 hospitals safe zones and support health care workers.",
-      "url": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
-      "date": "2026-12-28T20:17:52.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "How to hunt animals in GTA 6",
-      "summary": "Here's how to unlock hunting in GTA 6, how hunting works, and how to sell animals you have hunted to earn money.",
-      "url": "https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/",
-      "date": "2026-12-28T19:46:49.000Z"
     },
     {
       "lead": false,
@@ -108,38 +180,6 @@
     },
     {
       "lead": false,
-      "src": "GamesRadar",
-      "title": "Rockstar Games raises hopes for GTA 6 Online's RP servers after trademarking \"SixM\"",
-      "summary": "Potentially a follow-up to GTA Online's FiveM",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-games-and-take-two-raise-hopes-for-gta-6-onlines-roleplay-servers-after-trademarking-sixm/",
-      "date": "2026-12-26T13:50:19.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "Here's the best way to play through every chapter in GTA 6",
-      "summary": "GTA 6 is an absolutely colossal game that can be played in lots of different ways",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-all-chapters-guide/",
-      "date": "2026-12-25T14:00:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "5 Ways GTA 6 Out-Horizons Forza (and One Important Way it Doesn’t)",
-      "summary": "How GTA 6 puts the auto in Grand Theft Auto better than any other game in the series.",
-      "url": "https://www.ign.com/articles/5-ways-gta-6-out-horizons-forza-and-one-important-way-it-doesnt",
-      "date": "2026-12-23T22:49:53.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "Lucia Actress Manni L. Perez Reprises GTA 6 Role in Newly Released Travis Scott Music Video",
-      "summary": "Lucia actress Manni L. Perez has reprised her GTA 6 role in a newly released music video of Travis Scott's \"Burn This S**t Down.\"",
-      "url": "https://www.ign.com/articles/lucia-actress-manni-l-perez-reprises-gta-6-role-in-newly-released-travis-scott-music-video",
-      "date": "2026-12-23T20:40:43.000Z"
-    },
-    {
-      "lead": false,
       "src": "Eurogamer",
       "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
       "summary": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game. Read more",
@@ -153,46 +193,6 @@
       "summary": "A month is usually enough time to finish a single game, but for almost 90% of GTA 6 players, they still haven't rolled credits on the massive open-world experience. According to PSNProfiles (via Dexerto ), only 11% of PlayStation players have earned the trophy for completing GTA 5's campaign, which consists of dozen…",
       "url": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/",
       "date": "2026-12-21T16:09:46.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GameSpot",
-      "title": "GTA 6 Has Given A “Spark To The Whole Industry” Of What’s Possible, BioShock Creator Says",
-      "summary": "One of the most veteran and esteemed game developers working today, BioShock creator Ken Levine, has reacted to the immense critical and commercial success of Rockstar's GTA 6 . He said in an interview that the games released during this console generation have \"struggled to feel next-gen,\" but not GTA 6. \"I love th…",
-      "url": "https://www.gamespot.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-of-whats-possible-bioshock-creator-says/",
-      "date": "2026-12-21T14:37:13.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GameSpot",
-      "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
-      "summary": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it's pretty easy to do a little role-playing in Vice City. From being a remorseless six-star criminal to pretending that you're the Punisher , all the tools you need to enjoy this third space are waiting to be discovered, and for s…",
-      "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
-      "date": "2026-12-18T17:11:37.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GameSpot",
-      "title": "GTA 5 Saw Sales Surge During GTA 6 Launch Month",
-      "summary": "Rockstar's GTA 6 was the biggest video game launch in US history and the No. 1 best-selling game in November 2026. The game's predecessor, GTA 5, also saw a sales spike in November, surging up the charts, possibly due to its lower price. GTA 5 rose from No. 18 in October 2026 to No. 9 in November. Circana's Mat Pisc…",
-      "url": "https://www.gamespot.com/articles/gta-5-saw-sales-surge-during-gta-6-launch-month/",
-      "date": "2026-12-18T14:54:50.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GameSpot",
-      "title": "Nexus Mods Has A Message For GTA 6’s Eager Modding Community: Chill",
-      "summary": "GTA 6 has dozens of tricks up its metaphorical sleeve, but don't expect to sling webs like Spider-Man while exploring Vice City — unless you're running a modded version of the game. While the race to get the leaked Xbox Series X|S version of GTA 6 working smoothly on PC is still ongoing, modders have also been using…",
-      "url": "https://www.gamespot.com/articles/nexus-mods-has-a-message-for-gta-6-eager-modding-community-chill/",
-      "date": "2026-12-18T13:27:06.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "Surprising no one, GTA 6 had the biggest video game launch in US history - and it lifted up every other segment of the industry along with it, too",
-      "summary": "Grand Theft Auto 6 was not only the best-selling video in the US in November 2026 - and the best-selling title released in 2026 altogether - it also broke industry records by claiming the biggest video game launch in US history , based on dollar sales. Read more",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report",
-      "date": "2026-12-17T14:00:00.000Z"
     }
   ]
 }
