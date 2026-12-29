@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-28T22:16:27.706Z",
+  "updated": "2026-12-29T06:53:13.719Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "IGN",
+      "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+      "summary": "Actor George Anthony Richardson has sued Rockstar Games, alleging the developer used his likeness in GTA 6 for Boobie.",
+      "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+      "date": "2026-12-29T00:02:58.000Z"
+    },
+    {
+      "lead": false,
       "src": "Polygon",
       "title": "One of GTA 6's Best Missions Is Officially Getting Backlash From Doctors IRL",
       "summary": "The American College of Emergency Physicians is urging Rockstar to make GTA 6 hospitals safe zones and support health care workers.",
@@ -33,14 +41,6 @@
       "summary": "\"Why would they still be criminals?\"",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
       "date": "2026-12-28T17:24:38.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "GTA 6's Chapter 4 Comes With A Ragebaiting Catch",
-      "summary": "A critical PSA for anyone leaving chapter 3 in GTA 6 that's useful to know even if you're already in the middle of chapter 4",
-      "url": "https://www.polygon.com/gta-6-chapter-4-3-hotel-y-fast-travel-tablet-hideout/",
-      "date": "2026-12-28T16:47:28.000Z"
     },
     {
       "lead": false,
