@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-30T05:56:30.588Z",
+  "updated": "2026-12-30T14:00:55.606Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "IGN",
+      "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
+      "summary": "One of the more prolific Rockstar fan accounts has been digging through the game’s metadata lately and they believe Rockstar quietly nerfed relationship activity boosts in GTA 6, making it harder to maintain a high relationship level between Jason and Lucia.",
+      "url": "https://www.ign.com/articles/relationship-level-patch-gta-6",
+      "date": "2026-12-30T12:20:11.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+      "summary": "GTA 6 fans believe cut content indicates potential single-player DLC expansions. Here's the latest speculation.",
+      "url": "https://www.ign.com/articles/gta-6-players-are-making-maps-and-studying-cut-content-to-predict-potential-single-player-dlc",
+      "date": "2026-12-30T09:36:29.000Z"
+    },
+    {
+      "lead": false,
       "src": "IGN",
       "title": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
       "summary": "Court documents have shone new light on actor George Anthony Richardson's lawsuit with Rockstar Games over the character Boobie Ike in GTA 6.",
@@ -41,14 +57,6 @@
       "summary": "Obbe Vermeij recalls, \"for GTA 3 and onwards they didn't sort of market it that way\"",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/for-gta-1-rockstar-hired-someone-to-campaign-against-the-game-in-the-uk-which-gave-it-a-good-boost-once-the-parliament-started-talking-about-it/",
       "date": "2026-12-29T17:30:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines",
-      "summary": "GTA 6's Boobie has attracted fan backlash and is now at the heart of a lawsuit between a voice actor and Rockstar Games",
-      "url": "https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/",
-      "date": "2026-12-29T17:12:31.000Z"
     },
     {
       "lead": false,
@@ -161,14 +169,6 @@
       "summary": "GTA 2 was going to get an expansion, it sounds like",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-was-working-on-gta-2-5-set-in-miami-but-it-got-canned-ex-grand-theft-auto-lead-reveals/",
       "date": "2026-12-28T11:53:15.000Z"
-    },
-    {
-      "lead": false,
-      "src": "IGN",
-      "title": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
-      "summary": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\"",
-      "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
-      "date": "2026-12-27T23:28:33.000Z"
     },
     {
       "lead": false,
