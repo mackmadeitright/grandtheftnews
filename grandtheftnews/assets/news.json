@@ -1,9 +1,57 @@
 {
-  "updated": "2026-12-30T14:00:55.606Z",
+  "updated": "2026-12-30T23:54:51.159Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "GamesRadar",
+      "title": "Ex-Rockstar dev didn't feel \"any pressure\" with GTA 4 because 3 had already been so successful",
+      "summary": "But that doesn't mean the team weren't trying",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/ex-rockstar-dev-didnt-feel-any-pressure-with-gta-4-because-the-studio-had-already-made-a-successful-game-with-3-if-you-already-got-two-gold-medals-at-the-olympics-the-third-one-is-less-important/",
+      "date": "2026-12-30T23:48:50.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Polygon",
+      "title": "All gang hideout locations in GTA 6",
+      "summary": "GTA 6's gang hideouts are your ticket to cash, rare weapons, and standout vehicles. Here's where to find every gang hideout location in GTA 6.",
+      "url": "https://www.polygon.com/gta-6-gang-hideout-operations-locations/",
+      "date": "2026-12-30T23:04:49.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "GTA 6 is \"a smart game that assumes its players are smart,\" veteran dev says",
+      "summary": "Rockstar created an \"anecdote engine\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/its-one-thing-to-spend-a-lot-of-money-its-another-thing-to-spend-it-this-well-gta-6-is-a-smart-game-that-assumes-its-players-are-smart-veteran-dev-says/",
+      "date": "2026-12-30T18:11:03.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
+      "summary": "YouTuber The Scenic Gamer went to Key Largo in Florida, which is what GTA 6’s first chapter area, Key Lento, is based on. As well as visiting what looks like Jason’s stilted seafront house, the YouTuber saw the marina and the Rusty Anchor bar, which looks exactly the same as it does in-game.",
+      "url": "https://www.ign.com/articles/youtuber-travels-to-real-key-lento-meets-gta-6-npcs",
+      "date": "2026-12-30T16:46:39.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "Devs hope GTA 6 gives other games the confidence to be weird",
+      "summary": "\"I hope that other games can take inspiration from the way that it lets the player fail\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/devs-hope-gta-6-gives-other-games-the-confidence-to-be-weird-you-dont-have-to-sand-off-the-weirdness-or-the-meanness-or-the-stupid-s-in-order-to-have-broad-appeal/",
+      "date": "2026-12-30T15:34:28.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Kotaku",
+      "title": "GTA 6 Dataminers Claim To Have Discovered An Unused Setting That Addresses One Of The Game’s Most Debated Features",
+      "summary": "Players might soon have an option to reduce that dark area at the top of the screen",
+      "url": "https://kotaku.com/gta-6-dataminers-claim-theyve-found-a-currently-unused-setting-to-reduce-the-vignette-2001014820",
+      "date": "2026-12-30T15:31:07.000Z"
+    },
+    {
+      "lead": false,
       "src": "IGN",
       "title": "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
       "summary": "One of the more prolific Rockstar fan accounts has been digging through the game’s metadata lately and they believe Rockstar quietly nerfed relationship activity boosts in GTA 6, making it harder to maintain a high relationship level between Jason and Lucia.",
@@ -57,22 +105,6 @@
       "summary": "Obbe Vermeij recalls, \"for GTA 3 and onwards they didn't sort of market it that way\"",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/for-gta-1-rockstar-hired-someone-to-campaign-against-the-game-in-the-uk-which-gave-it-a-good-boost-once-the-parliament-started-talking-about-it/",
       "date": "2026-12-29T17:30:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Kotaku",
-      "title": "Emergency Physicians Ask Rockstar To Remove Hospital Violence From GTA 6: ‘This Is Not A Game, It Is A Reality We Face Every Day’",
-      "summary": "The American College of Emergency Physicians wants in-game hospitals to be ‘protected environments where players cannot engage in violence’",
-      "url": "https://kotaku.com/grand-theft-auto-6-gta6-hospital-mission-scene-violence-2001014480",
-      "date": "2026-12-29T16:30:53.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Kotaku",
-      "title": "Actor Claims Rockstar Stole His Likeness For GTA 6′s Boobie Ike In New Lawsuit",
-      "summary": "Two Boobies",
-      "url": "https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446",
-      "date": "2026-12-29T16:00:03.000Z"
     },
     {
       "lead": false,
@@ -148,14 +180,6 @@
     },
     {
       "lead": false,
-      "src": "IGN",
-      "title": "GTA 6 Actor Calls Gaming 'Wasted Time' and Has No Plans to Play Rockstar's Latest Title Himself",
-      "summary": "GTA 6 actor Michael Jai White has ruffled some feathers after saying he feels gaming is \"wasted time.\"",
-      "url": "https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
-      "date": "2026-12-28T18:14:43.000Z"
-    },
-    {
-      "lead": false,
       "src": "GamesRadar",
       "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\"",
       "summary": "\"Why would they still be criminals?\"",
@@ -169,30 +193,6 @@
       "summary": "GTA 2 was going to get an expansion, it sounds like",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-was-working-on-gta-2-5-set-in-miami-but-it-got-canned-ex-grand-theft-auto-lead-reveals/",
       "date": "2026-12-28T11:53:15.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "The best games like GTA 6 that you can play right now",
-      "summary": "Here are the 10 best games like GTA 6 to play right now if you are waiting for Rockstar's latest title to head to PC, or you're looking for something new",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/games-like-gta-6/",
-      "date": "2026-12-27T14:00:00.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Eurogamer",
-      "title": "Where are you in GTA 6? Only a fraction of players have managed to finish the game, and most are apparently in Chapter 3",
-      "summary": "Grand Theft Auto 6 has been out for a little over a month, and seeing as it dominated playtime across PlayStation and Xbox , not to mention its record-breaking sales , we wanted to look at how many of those millions of players actually finished the game. Read more",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-gta-6-completion-rate-main-story-achievements-trophies",
-      "date": "2026-12-22T09:55:40.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GameSpot",
-      "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
-      "summary": "A month is usually enough time to finish a single game, but for almost 90% of GTA 6 players, they still haven't rolled credits on the massive open-world experience. According to PSNProfiles (via Dexerto ), only 11% of PlayStation players have earned the trophy for completing GTA 5's campaign, which consists of dozen…",
-      "url": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/",
-      "date": "2026-12-21T16:09:46.000Z"
     }
   ]
 }
