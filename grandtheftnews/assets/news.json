@@ -1,9 +1,33 @@
 {
-  "updated": "2026-12-31T05:57:41.117Z",
+  "updated": "2026-12-31T14:18:03.914Z",
   "count": 24,
   "items": [
     {
       "lead": true,
+      "src": "Eurogamer",
+      "title": "GTA 6 is Eurogamer's game of the year 2026: Five developers from across the industry tell us why it's so special",
+      "summary": "So there you have it! GTA 6 is Eurogamer's game of the year . It's a stellar achievement: a video game as impossibly vast and deep as it is brilliant. Or as we wrote when it took the top spot on our 2026 list, \" GTA 6 is astounding because it's so many separate things, executed so surprisingly well, that it adds up…",
+      "url": "https://www.eurogamer.net/gta-6-best-of-2026-developers-why-its-so-special",
+      "date": "2026-12-31T11:32:40.000Z"
+    },
+    {
+      "lead": false,
+      "src": "IGN",
+      "title": "GTA 6 Kordell Actor Michael Jai White Clarifies Comments After Calling Gaming 'The Definition of Wasted Time'",
+      "summary": "Michael Jai White, the actor behind GTA 6 musclehead Kordell Grant, has clarified his recent statements where he called video games a waste of time.",
+      "url": "https://www.ign.com/articles/gta-6-kordell-actor-michael-jai-white-clarifies-video-games-waste-of-time",
+      "date": "2026-12-31T11:02:48.000Z"
+    },
+    {
+      "lead": false,
+      "src": "Eurogamer",
+      "title": "We cannot allow Grand Theft Auto 6 to be the last game of its kind",
+      "summary": "Here's a Grand Theft Auto 6 anecdote that never made it into the review : at some point, deep into the game's fourth chapter, I successfully robbed a bank vault &ndash; although this was a very temporary kind of success. After tailing the armoured van to the bank, following its couriers inside and clumsily blasting…",
+      "url": "https://www.eurogamer.net/gta-6-game-of-the-year-cannot-be-last-game-of-its-kind",
+      "date": "2026-12-31T10:00:00.000Z"
+    },
+    {
+      "lead": false,
       "src": "GamesRadar",
       "title": "Ex-Rockstar dev didn't feel \"any pressure\" with GTA 4 because 3 had already been so successful",
       "summary": "But that doesn't mean the team weren't trying",
@@ -148,14 +172,6 @@
     },
     {
       "lead": false,
-      "src": "IGN",
-      "title": "'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told to Delete Mocap Selfie",
-      "summary": "Cal Hampton actor Bobby Moynihan says Rockstar told him to delete a selfie he took while wearing a motion bodysuit. He had taken the photo while working on the game, but waited until GTA 6 was out before sharing it online.",
-      "url": "https://www.ign.com/articles/gta-6-cal-actor-delete-mocap-selfie-rockstar",
-      "date": "2026-12-29T10:18:43.000Z"
-    },
-    {
-      "lead": false,
       "src": "Eurogamer",
       "title": "My favourite moment of the year was the worst part of GTA 6",
       "summary": "As 2026 draws to a close, Eurogamer is celebrating another stellar year of releases with a look at some of our favourite video game moments from the last 12 months. Today, Chris defends an aftergame that made him wonderfully miserable. Read more",
@@ -172,27 +188,11 @@
     },
     {
       "lead": false,
-      "src": "IGN",
-      "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
-      "summary": "Actor George Anthony Richardson has sued Rockstar Games, alleging the developer used his likeness in GTA 6 for Boobie.",
-      "url": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
-      "date": "2026-12-29T00:02:58.000Z"
-    },
-    {
-      "lead": false,
       "src": "GamesRadar",
       "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\"",
       "summary": "\"Why would they still be criminals?\"",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
       "date": "2026-12-28T17:24:38.000Z"
-    },
-    {
-      "lead": false,
-      "src": "GamesRadar",
-      "title": "Rockstar was working on GTA 2.5 set in Miami, but it \"got canned,\" ex-Grand Theft Auto lead reveals",
-      "summary": "GTA 2 was going to get an expansion, it sounds like",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-was-working-on-gta-2-5-set-in-miami-but-it-got-canned-ex-grand-theft-auto-lead-reveals/",
-      "date": "2026-12-28T11:53:15.000Z"
     }
   ]
 }
