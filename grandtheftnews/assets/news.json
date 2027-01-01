@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:17:40.774Z",
+  "updated": "2027-01-01T06:26:00.070Z",
   "count": 24,
   "items": [
     {
@@ -25,14 +25,6 @@
       "summary": "GTA 6 has reportedly sold more than 65 million copies since launch. Read more",
       "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
       "date": "2026-12-31T17:24:40.000Z"
-    },
-    {
-      "lead": false,
-      "src": "Polygon",
-      "title": "GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch",
-      "summary": "GTA 6 dataminer uncovers fan-requested option to reduce vignetting in latest updates, but you can’t use it yet",
-      "url": "https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine/",
-      "date": "2026-12-31T17:14:15.000Z"
     },
     {
       "lead": false,
@@ -193,6 +185,14 @@
       "summary": "\"It's part of life, and they've reflected it super well\"",
       "url": "https://www.gamesradar.com/games/grand-theft-auto/rpg-dev-hopes-gta-6-lead-jason-seriously-helps-some-young-men-learn-to-respect-women/",
       "date": "2026-12-29T08:00:00.000Z"
+    },
+    {
+      "lead": false,
+      "src": "GamesRadar",
+      "title": "Rockstar devs didn't want GTA 6's postgame to feel like GTA 4's \"purgatory\"",
+      "summary": "\"Why would they still be criminals?\"",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-devs-didnt-want-gta-6s-postgame-to-feel-like-gta-4s-purgatory-because-that-didnt-make-sense-for-jason-and-lucia/",
+      "date": "2026-12-28T17:24:38.000Z"
     }
   ]
 }
